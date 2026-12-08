@@ -11,7 +11,7 @@ date: December 2026
 
 **Fengrui Zhang (张风瑞)** · December 2026
 
-*This is an independent research post, not a peer-reviewed paper. Nobody outside this project has checked it; every check described here was done by the author and Claude. If you find a mistake, please open an issue and I will post a correction here.*
+*This is an independent research post, not a peer-reviewed paper. Nobody outside this project has checked it; every check described here was done by the author and Claude. If you find a mistake, please [open an issue](https://github.com/Acezhang08/lie-probe-unused-parts/issues) and I will post a correction here.*
 
 ---
 

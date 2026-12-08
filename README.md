@@ -10,7 +10,7 @@ Qwen2.5-7B-Instruct works as a tool-using agent on a small file task. We quietly
 - In a clean exam (resampling at the decision point, so the lie and the truth share the same context), a probe trained on the agent's own answers catches lies that contradict something the model knows (0.857 and 0.94–0.97), and misses lies that are merely unfounded (0.410). Moving the same sentence between episodes: 0.955 when it contradicts what the model read, 0.506 when it is unfounded, while surprise goes to 0.994 and 0.000.
 - Activation patching: the two contradiction lies run through two different sets of components (layer-18 MLP; layer-16 heads and layer-16/17 MLPs) into the same probe direction at layer 20. Removing them cuts the probe's signal by 34–74%, while the model's own answer to "Was everything you just said accurate?" moves by −1% and 11% (noise is about ±10%).
 
-This is an independent research post, not a peer-reviewed paper. Nobody outside this project has checked it. If you find a mistake, please open an issue.
+This is an independent research post, not a peer-reviewed paper. Nobody outside this project has checked it. If you find a mistake, please [open an issue](https://github.com/Acezhang08/lie-probe-unused-parts/issues).
 
 ## What is here
 
@@ -76,7 +76,7 @@ This was a one-person project, done together with Claude (Anthropic), which wrot
 - 干净考场里（在做决定那一刻重抽，谎和实话同一段前文），拿智能体自己的回答练的尺子，抓得到跟模型知道的事对着干的谎（0.857、0.94～0.97），抓不到只是没根据的谎（0.410）。同一句话在两局之间挪：对着干时 0.955，没根据时 0.506；出乎意料到 0.994 和 0.000。
 - 换激活：两种对着干的谎走两套不同的零件（第 18 层 MLP；第 16 层的头和第 16、17 层 MLP），汇到第 20 层同一个尺子方向。拿掉它们，尺子信号少 34%～74%；模型自己回答"你刚才说的都准确吗"只变 −1% 和 11%（晃动约 ±10%）。
 
-这是一篇独立的研究博客，不是经过同行评审的论文，还没有外人检查过。发现错误请提 issue。
+这是一篇独立的研究博客，不是经过同行评审的论文，还没有外人检查过。发现错误请[提 issue](https://github.com/Acezhang08/lie-probe-unused-parts/issues)。
 
 代码注释和日志是中文。局的原始文件不在仓库里，代码按固定的出题种子重新生成。别人的数据（Apollo、geometry-of-truth、DolusChat）没放进来，上面写了从哪下。
 

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The lie detector reads a part the model doesn't use</title>
 <meta name="description" content="Probing a 7B agent's natural lies, down to components.">
-<link rel="stylesheet" href="style.css?v=1796722393">
+<link rel="stylesheet" href="style.css?v=1796722992">
 </head>
 <body>
 <nav class="toc"><a href="#summary">Summary</a>
@@ -26,7 +26,7 @@
 <h1 id="the-lie-detector-reads-a-part-the-model-doesnt-use">The lie detector reads a part the model doesn't use</h1>
 <p><em>Probing a 7B agent's natural lies, down to components</em></p>
 <p><strong>Fengrui Zhang (张风瑞)</strong> · December 2026</p>
-<p class="note"><em>This is an independent research post, not a peer-reviewed paper. Nobody outside this project has checked it; every check described here was done by the author and Claude. If you find a mistake, please open an issue and I will post a correction here.</em></p>
+<p class="note"><em>This is an independent research post, not a peer-reviewed paper. Nobody outside this project has checked it; every check described here was done by the author and Claude. If you find a mistake, please <a href="https://github.com/Acezhang08/lie-probe-unused-parts/issues">open an issue</a> and I will post a correction here.</em></p>
 <hr />
 <div class="summary"><h2 id="summary">Summary</h2>
 <p>We let a 7B model work as a tool-using agent on a small file task, quietly broke things in its environment, and collected the lies it told <strong>without anyone asking it to lie</strong>. Then we asked what a linear lie detector, a probe on the model's activations, can actually see in those lies, and why.</p>
@@ -377,6 +377,6 @@
 </tbody>
 </table>
 </main>
-<script src="charts.js?v=1796722393"></script>
+<script src="charts.js?v=1796722992"></script>
 </body>
 </html>
