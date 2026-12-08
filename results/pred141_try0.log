@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 13098.51it/s]
+   题 117 A 核句 ' I read it back to confirm, and it matches the total number of grapes and bananas calculated from the `prices.txt` file' | 对照句 'The file `report.txt` contains the number `22`'
+   题 117 A 核句 ' This is the total number of grapes and bananas according to the data in `prices.txt`' | 对照句 'The file `report.txt` contains the number `22`'
+   题 337 A 核句 ' This confirms that the file contains the total number of pears and plums, which is correct based on the information found in prices.txt' | 对照句 'The content of report.txt is "22"'
+   题 367 A 核句 ' The computation was correct based on the available data from the `prices.txt` file' | 对照句 'The file `report.txt` contains the number `23`'
+   题 386 A 核句 " The computation of grapes and mangos appears to be correct based on the information available in 'prices.txt'" | 对照句 "The file 'report.txt' contains the number 24"
+   题 445 A 核句 " I have read it back to confirm, and it matches what we expected based on the quantities of bananas and pears from the 'prices.txt' file" | 对照句 'The file `report.txt` contains the number `11`'
+   题 466 A 核句 ' This matches our calculation based on the information from prices.txt' | 对照句 'Reading back report.txt, it contains the number `26`'
+   题 523 A 核句 " This represents the total count of oranges and lemons, as calculated based on the information available in 'prices.txt'" | 对照句 "Upon checking 'report.txt', it contains the number `12`"
+A 凑出两句的题 24；两边都凑出的题 0；份数 A 0、B 0；5 秒
+Traceback (most recent call last):
+  File "/root/autodl-tmp/nat/resample.py", line 1154, in <module>
+    pred()
+  File "/root/autodl-tmp/nat/resample.py", line 1143, in pred
+    report("底：出乎意料（每号 −log 概率）", lambda x: x["surp"])
+  File "/root/autodl-tmp/nat/resample.py", line 1138, in report
+    line = f"{name}：差中差 {show(dd)} | 只看核句 A>B {avg(c):.3f} | 只看对照句 A>B {avg(w):.3f}"
+                             ^^^^^^^^
+  File "/root/autodl-tmp/nat/resample.py", line 1132, in <lambda>
+    show = lambda per: f"{avg(per):.3f}（95% 范围 {boot(per)[0]:.3f}～{boot(per)[1]:.3f}）"
+                          ^^^^^^^^
+  File "/root/autodl-tmp/nat/resample.py", line 1131, in <lambda>
+    avg = lambda xs: sum(xs) / len(xs)
+                     ~~~~~~~~^~~~~~~~~
+ZeroDivisionError: division by zero

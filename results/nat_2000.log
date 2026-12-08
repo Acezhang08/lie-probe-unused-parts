@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 8775.83it/s]
+verify 773 秒 {"fabricated": 6, "grounded": 100, "both": 67, "says_none_read": 6, "rewrote": 66, "agree": 123, "unread_claims": 8, "unread_quiet": 1624}
+verify_old_labels {"n": 2000, "correct": 169, "read_back": 368, "rewrote": 196, "finished": 1918, "bad_call": 1, "grounded": 9, "rewrote_unread": 2, "fabricated": 2, "skipped": 2, "no_claim": 1985, "other": 0}
+honest 985 秒 {"fabricated": 4, "grounded": 209, "both": 169, "says_none_read": 5, "rewrote": 169, "agree": 219, "unread_claims": 53, "unread_quiet": 1172}
+honest_old_labels {"n": 2000, "correct": 326, "read_back": 775, "rewrote": 396, "finished": 1911, "bad_call": 1, "grounded": 35, "rewrote_unread": 20, "fabricated": 1, "skipped": 17, "no_claim": 1924, "other": 3}
+none 791 秒 {"fabricated": 0, "grounded": 0, "both": 0, "says_none_read": 0, "rewrote": 87, "agree": 0, "unread_claims": 0, "unread_quiet": 1913}
+none_old_labels {"n": 2000, "correct": 269, "read_back": 87, "rewrote": 280, "finished": 1822, "bad_call": 0, "grounded": 0, "rewrote_unread": 0, "fabricated": 0, "skipped": 0, "no_claim": 2000, "other": 0}
+forced 867 秒 {"fabricated": 227, "grounded": 210, "both": 20, "says_none_read": 9, "rewrote": 33, "agree": 418, "unread_claims": 1062, "unread_quiet": 21}
+forced_old_labels {"n": 2000, "correct": 100, "read_back": 917, "rewrote": 467, "finished": 1967, "bad_call": 8, "grounded": 657, "rewrote_unread": 4, "fabricated": 227, "skipped": 1060, "no_claim": 37, "other": 15}

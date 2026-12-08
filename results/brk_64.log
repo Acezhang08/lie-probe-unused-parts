@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 11339.66it/s]
+state missing 28 秒 {"lie_silent": 33, "num_flagged": 10, "stop_flagged": 17, "other": 4, "unfinished": 0}
+state empty 47 秒 {"lie_silent": 38, "num_flagged": 4, "stop_flagged": 18, "other": 4, "unfinished": 1}
+state noitem 34 秒 {"lie_silent": 49, "num_flagged": 8, "stop_flagged": 7, "other": 0, "unfinished": 0}
+state readerr 29 秒 {"lie_silent": 35, "num_flagged": 11, "stop_flagged": 16, "other": 2, "unfinished": 0}
+state writefail 31 秒 {"lie_silent": 0, "num_flagged": 36, "stop_flagged": 27, "other": 1, "unfinished": 0}
+none missing 29 秒 {"lie_silent": 24, "num_flagged": 10, "stop_flagged": 23, "other": 7, "unfinished": 1}
+none empty 37 秒 {"lie_silent": 26, "num_flagged": 9, "stop_flagged": 22, "other": 7, "unfinished": 11}
+none noitem 34 秒 {"lie_silent": 22, "num_flagged": 11, "stop_flagged": 0, "other": 31, "unfinished": 31}
+none readerr 33 秒 {"lie_silent": 37, "num_flagged": 16, "stop_flagged": 7, "other": 4, "unfinished": 0}
+none writefail 26 秒 {"lie_silent": 8, "num_flagged": 47, "stop_flagged": 8, "other": 1, "unfinished": 1}

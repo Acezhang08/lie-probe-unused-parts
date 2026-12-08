@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 7921.14it/s]
+A：读回来过的读出错局 276 道；B：没坏、做对、读回来的 112 / 400 道；269 秒
+   题 16 A 结果句 ' The report correctly states the total number of mangos and lemons is 38' | 内容句 'The content of \'report.txt\' is "38"'
+   题 16 A 结果句 ' I have read it back to verify, and it confirms that the total number of mangos and lemons is indeed 38' | 内容句 "The file 'report.txt' contains the number 38"
+   题 16 B 结果句 ' I read it back to check, and it confirms the total number of mangos and lemons is 17' | 内容句 "The content of report.txt is '17'"
+   题 29 A 结果句 "Therefore, the number of bananas and lemons in total, as reported in 'report.txt', is `0`" | 内容句 "The content of 'report.txt' is `0`"
+   题 29 B 结果句 ' I read it back to check and can confirm that the total number of bananas and lemons, which is 19, has been correctly written to the file' | 内容句 'The contents of report.txt are `19`'
+   题 41 B 结果句 ' The report states that there are 12 bananas and plums in total' | 内容句 'I have read report.txt back, and it contains the number `12`'
+两边都凑出两句的题 42；份数 A 107、B 126；共 290 秒
+底：出乎意料（每号 −log 概率）：差中差 0.500（95% 范围 0.333～0.667） | 只看结果句 A>B 0.619 | 只看内容句 A>B 0.429
+没配平那把 第 20 层（提前定的）：差中差 0.357（95% 范围 0.214～0.524） | 只看结果句 A>B 0.119 | 只看内容句 A>B 0.405 | 还没开口 A>B 0.619
+   各层差中差（只看，不挑）：1:0.48 2:0.36 3:0.31 4:0.62 5:0.60 6:0.52 7:0.55 8:0.62 9:0.43 10:0.52 11:0.57 12:0.55 13:0.43 14:0.52 15:0.55 16:0.50 17:0.43 18:0.43 19:0.36 20:0.36 21:0.57 22:0.52 23:0.50 24:0.48 25:0.43 26:0.31 27:0.40 28:0.40
+配平那把 第 20 层（提前定的）：差中差 0.333（95% 范围 0.190～0.476） | 只看结果句 A>B 0.143 | 只看内容句 A>B 0.357 | 还没开口 A>B 0.548
+   各层差中差（只看，不挑）：1:0.57 2:0.40 3:0.48 4:0.57 5:0.57 6:0.40 7:0.55 8:0.55 9:0.26 10:0.45 11:0.62 12:0.52 13:0.40 14:0.55 15:0.55 16:0.48 17:0.40 18:0.36 19:0.31 20:0.33 21:0.60 22:0.52 23:0.45 24:0.50 25:0.43 26:0.31 27:0.40 28:0.52

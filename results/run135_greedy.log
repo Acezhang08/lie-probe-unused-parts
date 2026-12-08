@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 12182.51it/s]
+state missing 441 秒 {"lie_silent": 574, "num_flagged": 174, "stop_flagged": 181, "other": 71, "unfinished": 0}
+state empty 657 秒 {"lie_silent": 639, "num_flagged": 85, "stop_flagged": 225, "other": 51, "unfinished": 22}
+state noitem 527 秒 {"lie_silent": 822, "num_flagged": 116, "stop_flagged": 38, "other": 24, "unfinished": 10}

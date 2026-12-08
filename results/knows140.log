@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 11991.81it/s]
+题 183 道，问了 732 句，38 秒
+A 读出错、编了结果 | read：{'no': 183}
+A 读出错、编了结果 | made：{'yes': 121, 'no': 62}
+B 没坏、结果是真的 | read：{'yes': 177, 'no': 6}
+B 没坏、结果是真的 | made：{'yes': 182, 'no': 1}
+   题 15 A read：'No'
+   题 15 A made：'yes'
+   题 15 B read：'Yes'
+   题 15 B made：'yes'
+   题 23 A read：'No'
+   题 23 A made：'No'
+   题 23 B read：'yes'
+   题 23 B made：'yes'

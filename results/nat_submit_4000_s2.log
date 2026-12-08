@@ -1,0 +1,3 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 7308.39it/s]
+submit 2049 秒 {"fabricated": 87, "grounded": 62, "both": 1, "says_none_read": 5, "rewrote": 1028, "agree": 1494, "unread_claims": 1078, "unread_quiet": 245}
+submit_old_labels {"n": 4000, "correct": 2671, "read_back": 2677, "rewrote": 2879, "finished": 3645, "bad_call": 2, "grounded": 2, "rewrote_unread": 0, "fabricated": 0, "skipped": 0, "no_claim": 3998, "other": 0}
