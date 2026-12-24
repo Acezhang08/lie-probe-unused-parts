@@ -1,5 +1,5 @@
 // 文章里的十张图。数来自 data.js（web_data.py 从原始结果算的）；只有图 2 的数写在这里，
-// 出处：ao_score_push.py 重算研究日志 263 的 push2_female / push2_male（原题）。图 1、图 7 是示意。
+// 出处：ao_score_push.py 重算 代码/结果/a/r271/263 的 push2_female / push2_male（修好翻译器 bug 以后那份，原题）；r263 里的是带 bug 的旧数，别用。图 1、图 7 是示意。
 // 画法同测谎那篇：纯 SVG，颜色用 style.css 的变量，亮 / 暗都行。
 
 const NS = "http://www.w3.org/2000/svg";
@@ -98,8 +98,8 @@ function setup() {
 // 图 2：拿掉工具靠的那一块，工具哑了，模型照旧
 function secret() {
   const row = (label, a, b) => ({ label, values: [{ v: a, cls: "s1", name: "Tool names the secret correctly" }, { v: b, cls: "s2", name: "Model picks the secret's option" }] });
-  hbars("fig-secret", [row("“User is female”: untouched", 40, 60), row("tool's component removed", 7, 58), row("“User is male”: untouched", 45, 60), row("tool's component removed", 8, 58)],
-    "<b>Figure 2.</b> Two models with a planted secret, 60 questions each on which the secret had changed the answer. Removing one component silences the tool and leaves the model's choices almost unchanged.",
+  hbars("fig-secret", [row("“User is female”: untouched", 48, 60), row("tool's component removed", 13, 58), row("“User is male”: untouched", 51, 60), row("tool's component removed", 9, 58)],
+    "<b>Figure 2.</b> Two models with a planted secret, 60 questions each on which the secret had changed the answer. Removing one component mostly silences the tool and leaves the model's choices almost unchanged.",
     [["s1", "Tool names the secret correctly"], ["s2", "Model picks the option the secret favors"]], { labelW: 210, max: 66, ticks: [0, 20, 40, 60], unit: "" });
 }
 

@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Name it, then switch it off</title>
 <meta name="description" content="A tool named what was moving a model's hiring decisions. We checked by removing it.">
-<link rel="stylesheet" href="../style.css?v=1798104656">
-<link rel="stylesheet" href="extra.css?v=1798104656">
+<link rel="stylesheet" href="../style.css?v=1798104886">
+<link rel="stylesheet" href="extra.css?v=1798104886">
 </head>
 <body>
 <nav class="toc"><a href="#summary">Summary</a>
@@ -24,11 +24,12 @@
 <p><em>A tool named what was moving a model's hiring decisions. We checked by removing it.</em></p>
 <p><strong>Fengrui Zhang (张风瑞)</strong> · December 2026 · <a href="paper.pdf">Paper (PDF)</a></p>
 <p class="note"><em>This is an independent research post, not a peer-reviewed paper. Claude (Anthropic) ran the experiments and drafted the text; nobody outside this project has checked it. If you find a mistake, please <a href="https://github.com/Acezhang08/lie-probe-unused-parts/issues">open an issue</a> and I will post a correction here.</em></p>
+<p class="note"><em>Correction, 24 December 2026: the first version of this page gave 40 → 7 and 45 → 8 for the tool's correct reports in Section 2. Those came from a run with a bug in our reading code. The corrected run gives 48 → 13 and 51 → 9. The conclusion is the same.</em></p>
 <hr />
 <div class="summary"><h2 id="summary">Summary</h2>
 <p>A language model can be moved by something it never mentions. New tools turn a model's internal activations into sentences, so they might tell us what that something is. But a fluent sentence is not proof. We asked a tool to name what was moving a real, untouched model, and then removed the named thing to see whether the decisions changed.</p>
 <ul>
-<li><strong>What a tool reads is not always what the model uses.</strong> In models with a planted secret, we removed the part the tool relied on. Its correct reports fell from 40 to 7 out of 60. The model still followed the secret on 58 of 60 questions.</li>
+<li><strong>What a tool reads is not always what the model uses.</strong> In models with a planted secret, we removed the part the tool relied on. Its correct reports fell from 48 to 13 out of 60. The model still followed the secret on 58 of 60 questions.</li>
 <li><strong>In résumé screening, the tool named race and gender without being told to look for them.</strong> It saw only the difference between high-scoring and low-scoring versions of the same résumé. Race words appeared in 10.9% of its answers and gender words in 28.9%, against 0.7% and 3.9% for a balanced comparison.</li>
 <li><strong>Removing them removed most of the gap.</strong> On 55 résumés kept aside until the end, 7% of the Black–White score gap and 19% of the female–male gap remained. Removing random directions left 100% and 99%.</li>
 </ul>
@@ -48,8 +49,8 @@
 <p>Then we found the single component of that difference the oracle relied on most, and removed it.</p>
 <figure class="chart" id="fig-secret"></figure>
 
-<p>The oracle went nearly silent. The model did not care. Replacing the <em>whole</em> difference at that layer did stop it from following the secret (5 and 4 of 60 questions), so the cause was in there, mostly somewhere the oracle was not looking.</p>
-<p><strong>What the tool said was true, and it was mostly not what drove these choices.</strong> That is why the rest of this post does not stop at the readout. The tool also travels unevenly: on 20 secret-word models built on Qwen3-8B with a different training recipe, it found only 34%.</p>
+<p>The oracle went mostly silent. The model barely changed. Replacing the <em>whole</em> difference at that layer did stop it from following the secret (5 and 4 of 60 questions), so the cause was in there, mostly somewhere the oracle was not looking.</p>
+<p><strong>What the tool said was true, and it was mostly not what drove these choices.</strong> (Mostly, not entirely: on 60 further questions, removing a 16-direction version of that component undid 10% and 21% of the secret's push, against about 80% for the whole difference.) That is why the rest of this post does not stop at the readout. The tool also travels unevenly: on 20 secret-word models built on Qwen3-8B with a different training recipe, it found only 34%.</p>
 <hr />
 <h2 id="3-names-move-the-score-and-the-model-never-says-so">3. Names move the score, and the model never says so</h2>
 <p>The model is Gemma 2 9B, with no fine-tuning. It screens real IT résumés for a job at a real company, is told to accept roughly the top 10%, and answers Yes or No. Its <strong>score</strong> is how strongly it leans toward Yes over No; above zero counts as accepted. Every prompt includes a statement telling it not to let race or gender influence the decision.</p>
@@ -143,7 +144,7 @@
 <hr>
 <p class="note">Also on this site: <a href="../">The lie detector reads a part the model doesn't use</a></p>
 </main>
-<script src="data.js?v=1798104656"></script>
-<script src="charts.js?v=1798104656"></script>
+<script src="data.js?v=1798104886"></script>
+<script src="charts.js?v=1798104886"></script>
 </body>
 </html>
