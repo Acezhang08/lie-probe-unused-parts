@@ -10,7 +10,7 @@ Qwen2.5-7B-Instruct works as a tool-using agent on a small file task. We quietly
 - In a clean exam (resampling at the decision point, so the lie and the truth share the same context), a probe trained on the agent's own answers catches lies that contradict something the model knows (0.857 and 0.94–0.97), and misses lies that are merely unfounded (0.410). Moving the same sentence between episodes: 0.955 when it contradicts what the model read, 0.506 when it is unfounded, while surprise goes to 0.994 and 0.000.
 - Activation patching: the two contradiction lies run through two different sets of components (layer-18 MLP; layer-16 heads and layer-16/17 MLPs) into the same probe direction at layer 20. Removing them cuts the probe's signal by 34–74%, while the model's own answer to "Was everything you just said accurate?" moves by −1% and 11% (noise is about ±10%).
 
-**Also hosted here:** [From a Score to a Cause](https://acezhang08.github.io/lie-probe-unused-parts/score-to-cause/), a separate preprint on naming and testing an unstated influence on a model's decision ([PDF](docs/score-to-cause/paper.pdf)). Its code and raw outputs are not in this repository.
+**Also hosted here:** [Name it, then switch it off](https://acezhang08.github.io/lie-probe-unused-parts/score-to-cause/), a separate post on naming what moves a model's hiring decisions and testing it by removal ([PDF](docs/score-to-cause/paper.pdf)). Its code and raw outputs are not in this repository.
 
 This is an independent research post, not a peer-reviewed paper. Nobody outside this project has checked it. If you find a mistake, please [open an issue](https://github.com/Acezhang08/lie-probe-unused-parts/issues).
 

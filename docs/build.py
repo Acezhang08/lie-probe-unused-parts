@@ -41,7 +41,7 @@ html = f"""<!DOCTYPE html>
 <main>
 {body}
 <hr>
-<p class="note">Also on this site: <a href="score-to-cause/">From a Score to a Cause: Naming and Testing an Unstated Influence on a Language Model's Decision</a></p>
+<p class="note">Also on this site: <a href="score-to-cause/">Name it, then switch it off: a tool named what was moving a model's hiring decisions, and we checked</a></p>
 </main>
 <script src="charts.js?v={V}"></script>
 </body>

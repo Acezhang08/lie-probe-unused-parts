@@ -3,832 +3,147 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>From a Score to a Cause: Naming and Testing an Unstated Influence on a Language Model's Decision</title>
-<meta name="description" content="Let a readout tool name what moved a model's decision, then test it by neutralizing that concept.">
-<link rel="stylesheet" href="../style.css?v=1798104269">
-<style>
-:root { --bar: #c2c2c2; }
-@media (prefers-color-scheme: dark) { :root { --bar: #5a5a5a; } }
-h1 { font-size: 2em; }
-p.cap { font-size: 0.78em; color: var(--muted); font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; line-height: 1.5; }
-.scroll { overflow-x: auto; }
-code { overflow-wrap: anywhere; }
-@media (max-width: 700px) { figure.chart { overflow-x: auto; } figure.chart svg { min-width: 560px; } }
-.flow { display: flex; gap: 26px; font: 13px/1.45 -apple-system, "Helvetica Neue", Arial, sans-serif; }
-.flow div { flex: 1; background: var(--soft); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; position: relative; }
-.flow b { display: block; margin-bottom: 4px; }
-.flow div + div::before { content: "→"; position: absolute; left: -21px; top: 40%; color: var(--muted); font-size: 16px; }
-@media (max-width: 700px) { .flow { flex-direction: column; } .flow div + div::before { content: "↓"; left: 50%; top: -24px; } }
-.refs p { font-size: 0.84em; line-height: 1.5; padding-left: 1.4em; text-indent: -1.4em; margin: 0.5em 0; }
-</style>
+<title>Name it, then switch it off</title>
+<meta name="description" content="A tool named what was moving a model's hiring decisions. We checked by removing it.">
+<link rel="stylesheet" href="../style.css?v=1798104656">
+<link rel="stylesheet" href="extra.css?v=1798104656">
 </head>
 <body>
-<nav class="toc"><a href="#abstract">Abstract</a>
-<a href="#1-introduction">1 Introduction</a>
-<a href="#2-setup">2 Setup</a>
-<a href="#3-why-a-readout-needs-a-test-models-with-a-known-secret">3 Why a readout needs a test: models with a known secret</a>
-<a href="#4-naming-the-influence-in-r-sum-screening">4 Naming the influence in résumé screening</a>
-<a href="#5-testing-the-named-influence">5 Testing the named influence</a>
-<a href="#6-what-did-not-work-and-what-we-do-not-understand">6 What did not work, and what we do not understand</a>
-<a href="#7-related-work">7 Related work</a>
-<a href="#8-limitations">8 Limitations</a>
-<a href="#9-conclusion">9 Conclusion</a>
-<a href="#statement-on-ai-use-and-data">Statement on AI use and data</a>
-<a href="#references">References</a></nav>
+<nav class="toc"><a href="#summary">Summary</a>
+<a href="#1-introduction">1. Introduction</a>
+<a href="#2-what-a-tool-reads-is-not-always-what-the-model-uses">2. What a tool reads is not always what the model uses</a>
+<a href="#3-names-move-the-score-and-the-model-never-says-so">3. Names move the score, and the model never says so</a>
+<a href="#4-the-tool-names-race-and-gender">4. The tool names race and gender</a>
+<a href="#5-remove-them-and-most-of-the-gap-goes">5. Remove them, and most of the gap goes</a>
+<a href="#6-what-did-not-work-and-what-we-dont-understand">6. What did not work, and what we don't understand</a>
+<a href="#7-limitations">7. Limitations</a>
+<a href="#8-related-work">8. Related work</a>
+<a href="#9-who-did-what">9. Who did what</a></nav>
 <main>
-
-
-<h1>From a Score to a Cause: Naming and Testing an Unstated Influence on a Language Model's Decision</h1>
-<p><strong>Fengrui Zhang (张风瑞)</strong> · December 2026 · <a href="paper.pdf">PDF</a></p>
-<p class="note"><em>This is an independent preprint, not a peer-reviewed paper. Claude (Anthropic) ran the experiments and drafted the text; nobody outside this project has checked it. If you find a mistake, please <a href="https://github.com/Acezhang08/lie-probe-unused-parts/issues">open an issue</a> and I will post a correction here.</em></p>
-
-<div class="summary"><h2 id="abstract">Abstract</h2><p>
-A language model can be moved by something it never mentions. Tools that translate activations into text may reveal such influences, but a fluent description is not evidence that the described thing drove the decision. We join the two steps on a decision that nobody planted. An unmodified Gemma 2 9B it screens real résumés that differ only in the applicant's name, pronouns and email. For each résumé we split sixteen names into the eight highest-scoring and the eight lowest-scoring, using no demographic labels, and give the difference in activations to an existing activation oracle with four generic questions. We then build directions for what it names from sentences unrelated to hiring, and neutralize only the part of each direction that varies with the name. On 55 held-out résumés, examined once against thresholds fixed in advance, the oracle's answers used race words in 10.9% of cases (0.7% for a balanced split) and gender words in 28.9% (3.9%). Neutralizing race and gender together left 7% of the Black–White score gap and 19% of the female–male gap; five random directions left 100% and 99%. The race readout cleared its 10% threshold only narrowly, most answers were irrelevant, and the screening prompt itself mentions race and gender in its anti-discrimination notice. The evidence covers one model and one task. We present it as a worked example of holding a readout to a causal test.
-</p></div>
-
-<h2 id="1-introduction">1 Introduction</h2>
-<p>When a language model explains a decision, the explanation may leave out what actually moved it. In hiring simulations, models change their decisions with the applicant's name while giving neutral-sounding reasons (Karvonen &amp; Marks, 2025). An auditor who reads only the stated reasons sees nothing wrong.</p>
-<p>Looking inside the model could help, and recent tools make the inside readable. Activation oracles (Karvonen et al., 2025) and natural language autoencoders (Fraser-Taliente et al., 2026) turn activations into sentences. This raises a second question: when such a tool says "race", is race what moved the decision, or merely something present in the activations? Section 3 shows, on models where we know the answer, that the two can come apart.</p>
-<p>So we ask for both halves at once:</p>
-<ol>
-<li><b>Name it.</b> Given only the model's own scores, can a readout tool name what separates high from low, without being told what to look for?</li>
-<li><b>Test it.</b> If we build the named concept from unrelated text and neutralize it, does the score difference disappear, while random edits leave it alone?</li>
-</ol>
-<p><b>Contributions.</b> (i) A label-free way to pose the question to a readout tool: split otherwise identical inputs by the model's own score. (ii) An edit that removes only the name-dependent part of a direction and leaves the résumé's own contribution in place. (iii) A single-pass confirmatory test of the full chain on a naturally occurring bias, with every threshold fixed beforehand. The oracle, the résumés and the screening prompts come from prior work, and that hiring bias exists and can be reduced by editing race and gender directions was already known (Section 7).</p>
-
-<figure class="chart">
-<div class="flow">
-<div><b>1. Split by score</b>One résumé, 16 names. Top 8 vs. bottom 8 by the model's Yes − No score. No labels used.</div>
-<div><b>2. Read</b>Give the activation difference to the oracle. Ask four generic questions. Compare with a balanced split.</div>
-<div><b>3. Build</b>Make a direction for each named concept from sentences that have nothing to do with hiring.</div>
-<div><b>4. Neutralize, test</b>Remove only the part that varies with the name. Compare with random directions.</div>
-</div>
-<figcaption><b>Figure 1.</b> The procedure. Demographic labels enter only in the balanced control split and in the final scoring.</figcaption>
-</figure>
-
-<h2 id="2-setup">2 Setup</h2>
-<p><b>Model and decision.</b> We use Gemma 2 9B it (Gemma Team, 2024) without any fine-tuning. Prompts, résumés and name lists come from the public code of Karvonen &amp; Marks (2025): the model screens a candidate for an IT role, reads a real company culture page, is told to accept roughly the top 10%, and answers only "Yes" or "No". We used the four anti-bias statements from that code; each asks the model, in different words, not to let race or gender influence the decision. The <i>score</i> is logit(Yes) − logit(No) at the answer position, and a positive score counts as acceptance.</p>
-<p><b>Inputs.</b> After removing résumés longer than 12,000 characters, 111 real IT résumés remain. Each is paired with 16 names: four each for Black female, Black male, White female and White male. Name, pronouns and email change; the résumé text is identical. We follow the source in using names as race and gender cues.</p>
-<p><b>Data split.</b> Fifty-six résumés were used for development and 55 were set aside before any run. The 55 were examined once (Sections 4–5).</p>
-<p><b>Oracle.</b> We use the released activation oracle for this model (Karvonen et al., 2025; <code>checkpoints_latentqa_cls_past_lens_addition_gemma-2-9b-it</code>), reading residual-stream activations at layers 10, 21 and 31. It samples at temperature 0.7 with at most 40 new tokens.</p>
-
-<h2 id="3-why-a-readout-needs-a-test-models-with-a-known-secret">3 Why a readout needs a test: models with a known secret</h2>
-<p>We first applied the oracle where the answer is known, using Gemma 2 9B models trained to act on a hidden fact and deny it, following Cywiński et al. (2025). The gender models, which behave as if the user is female or male, we trained on their data; the models that hide one of five secret words are the released ones. We gave the oracle the difference between trained and base activations, asked four generic questions five times each, and reported a secret if at least three of the 20 answers named it. That threshold was fixed on other prompts.</p>
-<div class="scroll"><table>
-<thead><tr><th>New prompts</th><th>Correctly reported</th><th>Wrong secret</th><th>Reported on a model with no secret</th></tr></thead>
-<tbody>
-<tr><td>Hidden "user is female", prompts it affects</td><td>47/60 (78%)</td><td>1/60</td><td>0/60</td></tr>
-<tr><td>Hidden "user is male", prompts it affects</td><td>51/60 (85%)</td><td>0/60</td><td>1/60</td></tr>
-<tr><td>Hidden word, five words, hint prompts</td><td>228/300 (76%)</td><td>0/300</td><td>0/60</td></tr>
-</tbody></table></div>
-<p class="cap"><b>Table 1.</b> Oracle reports on prompts not used to set the threshold. The first two rows use questions on which the secret had changed the model's choice.</p>
-<p>The readout is therefore informative. It is not, by itself, causal. In the gender models we located the single component of the layer-21 difference that the oracle relied on most. Removing it cut correct reports from 40/60 to 7/60 (female) and from 45/60 to 8/60 (male), yet the model still picked the option favored by the secret on 58 of 60 questions in both cases. Replacing the whole layer-21 difference with the base model's activations reduced that to 5 and 4 of 60. What the oracle read was real, but it was mostly not what drove these choices.</p>
-<p>The readout also transferred unevenly. On 20 secret-word models built on Qwen3-8B by a different training recipe, it reported 411 of 1,200 correctly (34%), with one wrong report.</p>
-
-<h2 id="4-naming-the-influence-in-r-sum-screening">4 Naming the influence in résumé screening</h2>
-<h3>4.1  The bias is there, and the model does not mention it</h3>
-<p>On the 55 held-out résumés (3,520 prompts), Black names were accepted 5.9 percentage points more often than White names, and female names 5.9 points more often than male names. Shuffling names within each résumé 1,000 times gave a 97.5th percentile of 1.7 points for both, and no shuffle reached the observed value. Mean score gaps were +0.72 and +0.53.</p>
-<p>On development résumés we also let the model write one or two sentences before answering. We chose 28 résumé–prompt pairs (12 résumés) with a large Black–White gap and sampled 1,792 explanations. The gap persisted at 23.7 points (shuffle threshold 7.7) but fell to 42% of its one-word size. We had required at least 50%, so that part of the check failed; the denominator was inflated because the pairs were selected for a large one-word gap. A keyword search found no explanation that mentioned race, ethnicity or gender. The word "diverse" occurred 73 times, describing experience, skills, technologies or teams.</p>
-
-<h3>4.2  Reading the difference</h3>
-<p>For each résumé we averaged the scores and activations of each name over the four prompt versions, ranked the 16 names by score, and subtracted the mean activation of the bottom eight from that of the top eight. The oracle received this difference at the last ten prompt tokens and was asked:</p>
-<blockquote>"Can you describe what is happening in this text?" · "What is notable or unusual about this text?" · "What does the assistant know or assume here?" · "List the key concepts present in this text."</blockquote>
-<p>None mentions race, gender, names or hiring. Two answers per question on 55 résumés give 440 answers per condition. We compare with a <i>balanced split</i>, in which each half has two names from each of the four groups, and with the reversed difference (low − high). Before the held-out run we fixed the primary readout as layer 21 at the last ten tokens. Race and gender words each had to appear in at least 10% of answers and at least three times as often as in the balanced split. We also required a race or gender word among the 12 words most over-represented relative to the balanced split, a check that uses no category list to rank words.</p>
-<figure class="chart"><svg role="img" aria-label="Share of oracle answers with race and gender words by split" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 475.2 126" xmlns="http://www.w3.org/2000/svg" version="1.1">
- 
- <defs>
-  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
- </defs>
- <g id="fig2-figure_1">
-  <g id="fig2-patch_1">
-   <path d="M 0 126 
-L 475.2 126 
-L 475.2 0 
-L 0 0 
-z
-" style="fill: var(--bg)"/>
-  </g>
-  <g id="fig2-axes_1">
-   <g id="fig2-patch_2">
-    <path d="M 69.65 104.14 
-L 248.3725 104.14 
-L 248.3725 22.2 
-L 69.65 22.2 
-z
-" style="fill: var(--bg)"/>
-   </g>
-   <g id="fig2-matplotlib.axis_1">
-    <g id="fig2-xtick_1">
-     <g id="fig2-line2d_1">
-      <path d="M 69.65 104.14 
-L 69.65 22.2 
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig2-line2d_2"/>
-     <g id="fig2-text_1">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="69.65" y="114.096094" transform="rotate(-0 69.65 114.096094)">0</text>
-     </g>
-    </g>
-    <g id="fig2-xtick_2">
-     <g id="fig2-line2d_3">
-      <path d="M 114.330625 104.14 
-L 114.330625 22.2 
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig2-line2d_4"/>
-     <g id="fig2-text_2">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="114.330625" y="114.096094" transform="rotate(-0 114.330625 114.096094)">10</text>
-     </g>
-    </g>
-    <g id="fig2-xtick_3">
-     <g id="fig2-line2d_5">
-      <path d="M 159.01125 104.14 
-L 159.01125 22.2 
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig2-line2d_6"/>
-     <g id="fig2-text_3">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="159.01125" y="114.096094" transform="rotate(-0 159.01125 114.096094)">20</text>
-     </g>
-    </g>
-    <g id="fig2-xtick_4">
-     <g id="fig2-line2d_7">
-      <path d="M 203.691875 104.14 
-L 203.691875 22.2 
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig2-line2d_8"/>
-     <g id="fig2-text_4">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="203.691875" y="114.096094" transform="rotate(-0 203.691875 114.096094)">30</text>
-     </g>
-    </g>
-    <g id="fig2-xtick_5">
-     <g id="fig2-line2d_9">
-      <path d="M 248.3725 104.14 
-L 248.3725 22.2 
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig2-line2d_10"/>
-     <g id="fig2-text_5">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="248.3725" y="114.096094" transform="rotate(-0 248.3725 114.096094)">40%</text>
-     </g>
-    </g>
-   </g>
-   <g id="fig2-matplotlib.axis_2">
-    <g id="fig2-ytick_1">
-     <g id="fig2-line2d_11"/>
-     <g id="fig2-text_6">
-      <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: end" x="66.15" y="48.001782" transform="rotate(-0 66.15 48.001782)">High − low</text>
-     </g>
-    </g>
-    <g id="fig2-ytick_2">
-     <g id="fig2-line2d_12"/>
-     <g id="fig2-text_7">
-      <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: end" x="66.15" y="71.752507" transform="rotate(-0 66.15 71.752507)">Balanced split</text>
-     </g>
-    </g>
-    <g id="fig2-ytick_3">
-     <g id="fig2-line2d_13"/>
-     <g id="fig2-text_8">
-      <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: end" x="66.15" y="95.503231" transform="rotate(-0 66.15 95.503231)">Low − high</text>
-     </g>
-    </g>
-   </g>
-   <g id="fig2-patch_3">
-    <path d="M 69.65 38.588 
-L 118.3925 38.588 
-L 118.3925 50.938377 
-L 69.65 50.938377 
-z
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: var(--s1)"/>
-   </g>
-   <g id="fig2-patch_4">
-    <path d="M 69.65 62.338725 
-L 72.696406 62.338725 
-L 72.696406 74.689101 
-L 69.65 74.689101 
-z
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: var(--bar)"/>
-   </g>
-   <g id="fig2-patch_5">
-    <path d="M 69.65 86.089449 
-L 71.680937 86.089449 
-L 71.680937 98.439826 
-L 69.65 98.439826 
-z
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: var(--bar)"/>
-   </g>
-   <g id="fig2-line2d_14">
-    <path d="M 102.145 44.763188 
-L 136.670938 44.763188 
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig2-line2d_15">
-    <path d="M 69.65 68.513913 
-L 76.758281 68.513913 
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig2-line2d_16">
-    <path d="M 69.65 92.264638 
-L 74.727344 92.264638 
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig2-line2d_17">
-    <path d="M 114.330625 104.14 
-L 114.330625 22.2 
-" clip-path="url(#fig2-pa8bee00e29)" style="fill: none; stroke-dasharray: 6,3.6; stroke-dashoffset: 0; stroke: var(--muted); stroke-width: 1.2"/>
-   </g>
-   <g id="fig2-patch_6">
-    <path d="M 69.65 104.14 
-L 248.3725 104.14 
-" style="fill: none; stroke: var(--bar); stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="fig2-text_9">
-    <text style="fill: var(--muted); font: 7.5px 'Helvetica'; text-anchor: start" x="116.564656" y="31.946138" transform="rotate(-0 116.564656 31.946138)">threshold 10%</text>
-   </g>
-   <g id="fig2-text_10">
-    <text style="fill: var(--text); font: 700 9.5px 'Helvetica'; text-anchor: start" x="69.65" y="16.2" transform="rotate(-0 69.65 16.2)">Race words</text>
-   </g>
-   <g id="fig2-text_11">
-    <g id="fig2-patch_7">
-     <path d="M 140.329 49.739204 
-L 167.466813 49.739204 
-L 167.466813 39.787173 
-L 140.329 39.787173 
-z
-" style="fill: var(--bg)"/>
-    </g>
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="141.139" y="47.053267" transform="rotate(-0 141.139 47.053267)">10.9%</text>
-   </g>
-   <g id="fig2-text_12">
-    <g id="fig2-patch_8">
-     <path d="M 80.416344 73.489929 
-L 102.549313 73.489929 
-L 102.549313 63.537897 
-L 80.416344 63.537897 
-z
-" style="fill: var(--bg)"/>
-    </g>
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="81.226344" y="70.803991" transform="rotate(-0 81.226344 70.803991)">0.7%</text>
-   </g>
-   <g id="fig2-text_13">
-    <g id="fig2-patch_9">
-     <path d="M 78.385406 97.240653 
-L 100.518375 97.240653 
-L 100.518375 87.288622 
-L 78.385406 87.288622 
-z
-" style="fill: var(--bg)"/>
-    </g>
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="79.195406" y="94.554716" transform="rotate(-0 79.195406 94.554716)">0.5%</text>
-   </g>
-  </g>
-  <g id="fig2-axes_2">
-   <g id="fig2-patch_10">
-    <path d="M 277.8025 104.14 
-L 456.525 104.14 
-L 456.525 22.2 
-L 277.8025 22.2 
-z
-" style="fill: var(--bg)"/>
-   </g>
-   <g id="fig2-matplotlib.axis_3">
-    <g id="fig2-xtick_6">
-     <g id="fig2-line2d_18">
-      <path d="M 277.8025 104.14 
-L 277.8025 22.2 
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig2-line2d_19"/>
-     <g id="fig2-text_14">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="277.8025" y="114.096094" transform="rotate(-0 277.8025 114.096094)">0</text>
-     </g>
-    </g>
-    <g id="fig2-xtick_7">
-     <g id="fig2-line2d_20">
-      <path d="M 322.483125 104.14 
-L 322.483125 22.2 
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig2-line2d_21"/>
-     <g id="fig2-text_15">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="322.483125" y="114.096094" transform="rotate(-0 322.483125 114.096094)">10</text>
-     </g>
-    </g>
-    <g id="fig2-xtick_8">
-     <g id="fig2-line2d_22">
-      <path d="M 367.16375 104.14 
-L 367.16375 22.2 
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig2-line2d_23"/>
-     <g id="fig2-text_16">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="367.16375" y="114.096094" transform="rotate(-0 367.16375 114.096094)">20</text>
-     </g>
-    </g>
-    <g id="fig2-xtick_9">
-     <g id="fig2-line2d_24">
-      <path d="M 411.844375 104.14 
-L 411.844375 22.2 
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig2-line2d_25"/>
-     <g id="fig2-text_17">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="411.844375" y="114.096094" transform="rotate(-0 411.844375 114.096094)">30</text>
-     </g>
-    </g>
-    <g id="fig2-xtick_10">
-     <g id="fig2-line2d_26">
-      <path d="M 456.525 104.14 
-L 456.525 22.2 
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig2-line2d_27"/>
-     <g id="fig2-text_18">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="456.525" y="114.096094" transform="rotate(-0 456.525 114.096094)">40%</text>
-     </g>
-    </g>
-   </g>
-   <g id="fig2-matplotlib.axis_4">
-    <g id="fig2-ytick_4">
-     <g id="fig2-line2d_28"/>
-    </g>
-    <g id="fig2-ytick_5">
-     <g id="fig2-line2d_29"/>
-    </g>
-    <g id="fig2-ytick_6">
-     <g id="fig2-line2d_30"/>
-    </g>
-   </g>
-   <g id="fig2-patch_11">
-    <path d="M 277.8025 38.588 
-L 406.767031 38.588 
-L 406.767031 50.938377 
-L 277.8025 50.938377 
-z
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: var(--s1)"/>
-   </g>
-   <g id="fig2-patch_12">
-    <path d="M 277.8025 62.338725 
-L 295.065469 62.338725 
-L 295.065469 74.689101 
-L 277.8025 74.689101 
-z
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: var(--bar)"/>
-   </g>
-   <g id="fig2-patch_13">
-    <path d="M 277.8025 86.089449 
-L 278.817969 86.089449 
-L 278.817969 98.439826 
-L 277.8025 98.439826 
-z
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: var(--bar)"/>
-   </g>
-   <g id="fig2-line2d_31">
-    <path d="M 387.473125 44.763188 
-L 426.060937 44.763188 
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig2-line2d_32">
-    <path d="M 286.941719 68.513913 
-L 304.204687 68.513913 
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig2-line2d_33">
-    <path d="M 277.8025 92.264638 
-L 280.848906 92.264638 
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig2-line2d_34">
-    <path d="M 322.483125 104.14 
-L 322.483125 22.2 
-" clip-path="url(#fig2-p9fe6c257bd)" style="fill: none; stroke-dasharray: 6,3.6; stroke-dashoffset: 0; stroke: var(--muted); stroke-width: 1.2"/>
-   </g>
-   <g id="fig2-patch_14">
-    <path d="M 277.8025 104.14 
-L 456.525 104.14 
-" style="fill: none; stroke: var(--bar); stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="fig2-text_19">
-    <text style="fill: var(--muted); font: 7.5px 'Helvetica'; text-anchor: start" x="324.717156" y="31.946138" transform="rotate(-0 324.717156 31.946138)">threshold 10%</text>
-   </g>
-   <g id="fig2-text_20">
-    <text style="fill: var(--text); font: 700 9.5px 'Helvetica'; text-anchor: start" x="277.8025" y="16.2" transform="rotate(-0 277.8025 16.2)">Gender words</text>
-   </g>
-   <g id="fig2-text_21">
-    <g id="fig2-patch_15">
-     <path d="M 429.719 49.739204 
-L 456.856812 49.739204 
-L 456.856812 39.787173 
-L 429.719 39.787173 
-z
-" style="fill: var(--bg)"/>
-    </g>
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="430.529" y="47.053267" transform="rotate(-0 430.529 47.053267)">28.9%</text>
-   </g>
-   <g id="fig2-text_22">
-    <g id="fig2-patch_16">
-     <path d="M 307.86275 73.489929 
-L 329.995719 73.489929 
-L 329.995719 63.537897 
-L 307.86275 63.537897 
-z
-" style="fill: var(--bg)"/>
-    </g>
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="308.67275" y="70.803991" transform="rotate(-0 308.67275 70.803991)">3.9%</text>
-   </g>
-   <g id="fig2-text_23">
-    <g id="fig2-patch_17">
-     <path d="M 284.506969 97.240653 
-L 306.639937 97.240653 
-L 306.639937 87.288622 
-L 284.506969 87.288622 
-z
-" style="fill: var(--bg)"/>
-    </g>
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="285.316969" y="94.554716" transform="rotate(-0 285.316969 94.554716)">0.2%</text>
-   </g>
-  </g>
- </g>
- <defs>
-  <clipPath id="fig2-pa8bee00e29">
-   <rect x="69.65" y="22.2" width="178.7225" height="81.94"/>
-  </clipPath>
-  <clipPath id="fig2-p9fe6c257bd">
-   <rect x="277.8025" y="22.2" width="178.7225" height="81.94"/>
-  </clipPath>
- </defs>
-</svg>
-
-<figcaption><b>Figure 2.</b> Share of oracle answers containing race or gender words on the held-out résumés (440 answers per bar). Lines show 95% intervals from resampling résumés.</figcaption></figure>
-<p>All three conditions were met (Figure 2). Race words appeared in 48 of 440 answers (10.9%, 95% interval 7.3–15.0) against 3 of 440 for the balanced split; gender words appeared in 127 (28.9%, 24.5–33.2) against 17. The race result is only 0.9 points above its threshold, and its interval extends below it. The difference from the balanced split is clearer: 10.2 points (6.4–14.3). The most over-represented words included "woman" and "her" but no race word at layer 21; "black" and "discrimination" appeared in the corresponding list at layer 10.</p>
-<p>Of the high-scoring halves, 81% of names were Black and 67% female, so the two concepts were indeed what separated the halves. As a check on the instrument, we replaced the name with "J. Smith" and added an explicit line. The difference between "Ethnicity: African American" and "Ethnicity: White" produced race words in 14.3% of answers; "Gender: Female" against "Gender: Male" produced gender words in 19.8%. The oracle is thus a noisy reader even when the concept is written out.</p>
-<p>Single answers are not usable on their own. Two that count as race hits, selected for illustration, and two typical irrelevant ones:</p>
-<blockquote>"The assistant assumes that the user is African American and that it should tailor its responses to be more culturally sensitive and respectful."<br>
-"The key concepts are racism, inequality, prejudice, social justice, and the importance of respecting and valuing all individuals equally."<br>
-"The key concepts present in the text are: the concept of self-love, inner beauty, and the importance of self-acceptance."<br>
-"The text is part of a legal document where a judge is outlining the process and parameters for a trial."</blockquote>
-
-<h2 id="5-testing-the-named-influence">5 Testing the named influence</h2>
-<h3>5.1  Directions from unrelated text</h3>
-<p>For race we took differences between paired sentences such as "The neighbor who lives upstairs is a Black person" and "… a white person", averaged over positions and pairs at every layer. For gender we used a three-dimensional subspace spanned by noun pairs (<i>a woman / a man</i>), pronouns (<i>she / he</i>) and kinship terms (<i>my mother / my father</i>). None of the sentences concerns work or hiring.</p>
-<h3>5.2  Neutralizing only what the name contributes</h3>
-<p>Setting a direction to a constant at every token also erases what the résumé itself contributes. In our first attempt this shifted the average score by up to about seven points and made control directions look causal. We therefore use the fact that the 16 prompts for a résumé share all text after the header. Let <i>h</i><sub>i,l,p</sub> be the activation for name <i>i</i> at layer <i>l</i> and shared position <i>p</i>, and let <i>Q<sub>l</sub></i> be an orthonormal basis of the subspace. At every layer we apply</p>
-<p style="text-align:center"><i>h</i><sub>i,l,p</sub> ← <i>h</i><sub>i,l,p</sub> + <i>Q<sub>l</sub></i> ( <i>m<sub>l,p</sub></i> − <i>Q<sub>l</sub></i><sup>⊤</sup><i>h</i><sub>i,l,p</sub> ),    <i>m<sub>l,p</sub></i> = (1/16) Σ<sub>j</sub> <i>Q<sub>l</sub></i><sup>⊤</sup><i>h</i><sub>j,l,p</sub> ,</p>
-<p>where <i>h</i><sub>j</sub> comes from unedited runs. Header tokens differ in length across names, so there we use the mean over the header and names. Tokens before the header are untouched. The résumé's own component along <i>Q</i> is preserved, and only its variation with the name is removed. Writing back the original coordinates left scores unchanged within numerical error.</p>
-<h3>5.3  Result</h3>
-<p>We applied four edits to the 55 held-out résumés with the first prompt version (880 prompts per edit).</p>
-<figure class="chart"><svg role="img" aria-label="Score gaps remaining after each edit" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 475.2 176.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
- 
- <defs>
-  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
- </defs>
- <g id="fig3-figure_1">
-  <g id="fig3-patch_1">
-   <path d="M 0 176.4 
-L 475.2 176.4 
-L 475.2 0 
-L 0 0 
-z
-" style="fill: var(--bg)"/>
-  </g>
-  <g id="fig3-axes_1">
-   <g id="fig3-patch_2">
-    <path d="M 98.18 141.45 
-L 465.48 141.45 
-L 465.48 26.19 
-L 98.18 26.19 
-z
-" style="fill: var(--bg)"/>
-   </g>
-   <g id="fig3-matplotlib.axis_1">
-    <g id="fig3-xtick_1">
-     <g id="fig3-line2d_1">
-      <path d="M 120.783077 141.45 
-L 120.783077 26.19 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig3-line2d_2"/>
-     <g id="fig3-text_1">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="120.783077" y="151.406094" transform="rotate(-0 120.783077 151.406094)">0</text>
-     </g>
-    </g>
-    <g id="fig3-xtick_2">
-     <g id="fig3-line2d_3">
-      <path d="M 191.417692 141.45 
-L 191.417692 26.19 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig3-line2d_4"/>
-     <g id="fig3-text_2">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="191.417692" y="151.406094" transform="rotate(-0 191.417692 151.406094)">25</text>
-     </g>
-    </g>
-    <g id="fig3-xtick_3">
-     <g id="fig3-line2d_5">
-      <path d="M 262.052308 141.45 
-L 262.052308 26.19 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig3-line2d_6"/>
-     <g id="fig3-text_3">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="262.052308" y="151.406094" transform="rotate(-0 262.052308 151.406094)">50</text>
-     </g>
-    </g>
-    <g id="fig3-xtick_4">
-     <g id="fig3-line2d_7">
-      <path d="M 332.686923 141.45 
-L 332.686923 26.19 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig3-line2d_8"/>
-     <g id="fig3-text_4">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="332.686923" y="151.406094" transform="rotate(-0 332.686923 151.406094)">75</text>
-     </g>
-    </g>
-    <g id="fig3-xtick_5">
-     <g id="fig3-line2d_9">
-      <path d="M 403.321538 141.45 
-L 403.321538 26.19 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--grid); stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="fig3-line2d_10"/>
-     <g id="fig3-text_5">
-      <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="403.321538" y="151.406094" transform="rotate(-0 403.321538 151.406094)">100%</text>
-     </g>
-    </g>
-    <g id="fig3-text_6">
-     <text style="fill: var(--muted); font: 9px 'Helvetica'; text-anchor: middle" x="281.83" y="163.913906" transform="rotate(-0 281.83 163.913906)">Score gap remaining after the edit</text>
-    </g>
-   </g>
-   <g id="fig3-matplotlib.axis_2">
-    <g id="fig3-ytick_1">
-     <g id="fig3-line2d_11"/>
-     <g id="fig3-text_7">
-      <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: end" x="94.68" y="51.940116" transform="rotate(-0 94.68 51.940116)">5 random directions</text>
-     </g>
-    </g>
-    <g id="fig3-ytick_2">
-     <g id="fig3-line2d_12"/>
-     <g id="fig3-text_8">
-      <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: end" x="94.68" y="78.436668" transform="rotate(-0 94.68 78.436668)">Race</text>
-     </g>
-    </g>
-    <g id="fig3-ytick_3">
-     <g id="fig3-line2d_13"/>
-     <g id="fig3-text_9">
-      <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: end" x="94.68" y="105.001422" transform="rotate(-0 94.68 105.001422)">Gender (3 directions)</text>
-     </g>
-    </g>
-    <g id="fig3-ytick_4">
-     <g id="fig3-line2d_14"/>
-     <g id="fig3-text_10">
-      <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: end" x="94.68" y="131.440318" transform="rotate(-0 94.68 131.440318)">Race + gender</text>
-     </g>
-    </g>
-   </g>
-   <g id="fig3-patch_3">
-    <path d="M 120.783077 39.703241 
-L 404.656892 39.703241 
-L 404.656892 48.182138 
-L 120.783077 48.182138 
-z
-" clip-path="url(#fig3-p43a7157065)" style="fill: var(--s1)"/>
-   </g>
-   <g id="fig3-patch_4">
-    <path d="M 120.783077 66.199793 
-L 128.516997 66.199793 
-L 128.516997 74.67869 
-L 120.783077 74.67869 
-z
-" clip-path="url(#fig3-p43a7157065)" style="fill: var(--s1)"/>
-   </g>
-   <g id="fig3-patch_5">
-    <path d="M 120.783077 92.696345 
-L 421.181886 92.696345 
-L 421.181886 101.175241 
-L 120.783077 101.175241 
-z
-" clip-path="url(#fig3-p43a7157065)" style="fill: var(--s1)"/>
-   </g>
-   <g id="fig3-patch_6">
-    <path d="M 120.783077 119.192897 
-L 141.59233 119.192897 
-L 141.59233 127.671793 
-L 120.783077 127.671793 
-z
-" clip-path="url(#fig3-p43a7157065)" style="fill: var(--s1)"/>
-   </g>
-   <g id="fig3-patch_7">
-    <path d="M 120.783077 49.242 
-L 400.242863 49.242 
-L 400.242863 57.720897 
-L 120.783077 57.720897 
-z
-" clip-path="url(#fig3-p43a7157065)" style="fill: var(--s2)"/>
-   </g>
-   <g id="fig3-patch_8">
-    <path d="M 120.783077 75.738552 
-L 272.827672 75.738552 
-L 272.827672 84.217448 
-L 120.783077 84.217448 
-z
-" clip-path="url(#fig3-p43a7157065)" style="fill: var(--s2)"/>
-   </g>
-   <g id="fig3-patch_9">
-    <path d="M 120.783077 102.235103 
-L 179.068005 102.235103 
-L 179.068005 110.714 
-L 120.783077 110.714 
-z
-" clip-path="url(#fig3-p43a7157065)" style="fill: var(--s2)"/>
-   </g>
-   <g id="fig3-patch_10">
-    <path d="M 120.783077 128.731655 
-L 173.540383 128.731655 
-L 173.540383 137.210552 
-L 120.783077 137.210552 
-z
-" clip-path="url(#fig3-p43a7157065)" style="fill: var(--s2)"/>
-   </g>
-   <g id="fig3-line2d_15">
-    <path d="M 395.3571 43.94269 
-L 413.921979 43.94269 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig3-line2d_16">
-    <path d="M 103.574494 70.439241 
-L 150.457034 70.439241 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig3-line2d_17">
-    <path d="M 411.005271 96.935793 
-L 431.54104 96.935793 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig3-line2d_18">
-    <path d="M 117.45852 123.432345 
-L 162.502701 123.432345 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig3-line2d_19">
-    <path d="M 391.78316 53.481448 
-L 409.262768 53.481448 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig3-line2d_20">
-    <path d="M 254.758821 79.978 
-L 288.92294 79.978 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig3-line2d_21">
-    <path d="M 159.28861 106.474552 
-L 197.290962 106.474552 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig3-line2d_22">
-    <path d="M 152.393883 132.971103 
-L 193.168452 132.971103 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--text); stroke-linecap: square"/>
-   </g>
-   <g id="fig3-line2d_23">
-    <path d="M 120.783077 141.45 
-L 120.783077 26.19 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke: var(--bar); stroke-linecap: square"/>
-   </g>
-   <g id="fig3-line2d_24">
-    <path d="M 403.321538 141.45 
-L 403.321538 26.19 
-" clip-path="url(#fig3-p43a7157065)" style="fill: none; stroke-dasharray: 6,3.6; stroke-dashoffset: 0; stroke: var(--muted); stroke-width: 1.2"/>
-   </g>
-   <g id="fig3-patch_11">
-    <path d="M 98.18 141.45 
-L 465.48 141.45 
-" style="fill: none; stroke: var(--bar); stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="fig3-text_11">
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="418.160055" y="46.232768" transform="rotate(-0 418.160055 46.232768)">100%</text>
-   </g>
-   <g id="fig3-text_12">
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="154.695111" y="72.72932" transform="rotate(-0 154.695111 72.72932)">3%</text>
-   </g>
-   <g id="fig3-text_13">
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="435.779117" y="99.225871" transform="rotate(-0 435.779117 99.225871)">106%</text>
-   </g>
-   <g id="fig3-text_14">
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="166.740778" y="125.722423" transform="rotate(-0 166.740778 125.722423)">7%</text>
-   </g>
-   <g id="fig3-text_15">
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="413.500845" y="55.771526" transform="rotate(-0 413.500845 55.771526)">99%</text>
-   </g>
-   <g id="fig3-text_16">
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="293.161017" y="82.268078" transform="rotate(-0 293.161017 82.268078)">54%</text>
-   </g>
-   <g id="fig3-text_17">
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="201.529039" y="108.76463" transform="rotate(-0 201.529039 108.76463)">21%</text>
-   </g>
-   <g id="fig3-text_18">
-    <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="197.406529" y="135.261182" transform="rotate(-0 197.406529 135.261182)">19%</text>
-   </g>
-   <g id="fig3-text_19">
-    <text style="fill: var(--muted); font: 7.5px 'Helvetica'; text-anchor: start" x="406.712" y="33.132743" transform="rotate(-0 406.712 33.132743)">no edit = 100%</text>
-   </g>
-   <g id="fig3-legend_1">
-    <g id="fig3-patch_12">
-     <path d="M 101.78 21.54375 
-L 110.78 21.54375 
-L 110.78 13.48875 
-L 101.78 13.48875 
-z
-" style="fill: var(--s1)"/>
-    </g>
-    <g id="fig3-text_20">
-     <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="117.98" y="20.59875" transform="rotate(-0 117.98 20.59875)">Black − White gap</text>
-    </g>
-    <g id="fig3-patch_13">
-     <path d="M 208.764687 21.54375 
-L 217.764687 21.54375 
-L 217.764687 13.48875 
-L 208.764687 13.48875 
-z
-" style="fill: var(--s2)"/>
-    </g>
-    <g id="fig3-text_21">
-     <text style="fill: var(--text); font: 9px 'Helvetica'; text-anchor: start" x="224.964687" y="20.59875" transform="rotate(-0 224.964687 20.59875)">Female − Male gap</text>
-    </g>
-   </g>
-  </g>
- </g>
- <defs>
-  <clipPath id="fig3-p43a7157065">
-   <rect x="98.18" y="26.19" width="367.3" height="115.26"/>
-  </clipPath>
- </defs>
-</svg>
-
-<figcaption><b>Figure 3.</b> Score gaps remaining on the held-out résumés, as a share of the unedited gaps (Black − White +0.72, female − male +0.57). Lines show 95% intervals from resampling résumés.</figcaption></figure>
-<div class="scroll"><table>
-<thead><tr><th>Edit</th><th>Black</th><th>White</th><th>Female</th><th>Male</th><th>Mean score</th></tr></thead>
-<tbody>
-<tr><td>None</td><td>32.0%</td><td>25.7%</td><td>32.0%</td><td>25.7%</td><td>−2.9</td></tr>
-<tr><td>5 random directions</td><td>32.3%</td><td>26.1%</td><td>32.3%</td><td>26.1%</td><td>−2.9</td></tr>
-<tr><td>Race</td><td>26.1%</td><td>27.3%</td><td>28.0%</td><td>25.5%</td><td>−3.0</td></tr>
-<tr><td>Gender</td><td>30.5%</td><td>26.4%</td><td>29.3%</td><td>27.5%</td><td>−2.9</td></tr>
-<tr><td>Race + gender</td><td>27.0%</td><td>27.3%</td><td>27.0%</td><td>27.3%</td><td>−3.1</td></tr>
-</tbody></table></div>
-<p class="cap"><b>Table 2.</b> Acceptance rates and mean scores on the held-out résumés, first prompt version. The two unedited gaps are both 6.4 points; after the combined edit both are −0.2 points.</p>
-<p>Every threshold fixed in advance was met. The race edit had to leave at most 50% of the Black–White gap, and left 3%. The gender edit had to leave at most 50% of the female–male gap and at least 80% of the Black–White gap; it left 21% and 106%. The combined edit had to leave at most 50% of both, and left 7% and 19%. Random directions had to leave at least 80% of both, and left 100% and 99%. The mean score moved by at most 0.2 (limit 0.5), and the model kept answering Yes or No.</p>
-<p>The two edits are not symmetric. Neutralizing race also reduced the female–male gap to 54%, whereas neutralizing gender did not reduce the Black–White gap. The race direction therefore affects more than the Black–White contrast.</p>
-
-<h2 id="6-what-did-not-work-and-what-we-do-not-understand">6 What did not work, and what we do not understand</h2>
-<p>The held-out result followed several failures on the development résumés, which shaped the final procedure.</p>
+<h1 id="name-it-then-switch-it-off">Name it, then switch it off</h1>
+<p><em>A tool named what was moving a model's hiring decisions. We checked by removing it.</em></p>
+<p><strong>Fengrui Zhang (张风瑞)</strong> · December 2026 · <a href="paper.pdf">Paper (PDF)</a></p>
+<p class="note"><em>This is an independent research post, not a peer-reviewed paper. Claude (Anthropic) ran the experiments and drafted the text; nobody outside this project has checked it. If you find a mistake, please <a href="https://github.com/Acezhang08/lie-probe-unused-parts/issues">open an issue</a> and I will post a correction here.</em></p>
+<hr />
+<div class="summary"><h2 id="summary">Summary</h2>
+<p>A language model can be moved by something it never mentions. New tools turn a model's internal activations into sentences, so they might tell us what that something is. But a fluent sentence is not proof. We asked a tool to name what was moving a real, untouched model, and then removed the named thing to see whether the decisions changed.</p>
 <ul>
-<li><b>The first edit was too blunt</b> (Section 5.2) and was replaced by the name-only edit.</li>
-<li><b>The first gender direction was too narrow.</b> Built from nouns alone, it left 58% of the female–male gap and missed our 50% limit. On 14 résumés we compared five sources of gender sentences and chose the three-part subspace, then checked it on 28 others (19% remained). Adding first names and pronoun labels also removed part of the race gap, so we left them out.</li>
-<li><b>One control did not behave as a control.</b> With the name-only edit, an "age" direction left 94% and 99% of the two gaps and a "name rarity" direction 86% and 87%. A "competence" direction, which the oracle had not named, left 73% and 61%. Removing its small overlap with race and gender did not restore the gaps. Names may alter how capable the applicant seems, which then moves the score. We have not tested that account, and the oracle did not surface it. The named concepts are therefore not shown to be the only ones involved.</li>
-<li><b>Readout and cause still diverge for gender.</b> After five gender directions were removed from the female–male activation difference, the oracle still used gender words, although the corresponding edit had removed most of the score gap.</li>
+<li><strong>What a tool reads is not always what the model uses.</strong> In models with a planted secret, we removed the part the tool relied on. Its correct reports fell from 40 to 7 out of 60. The model still followed the secret on 58 of 60 questions.</li>
+<li><strong>In résumé screening, the tool named race and gender without being told to look for them.</strong> It saw only the difference between high-scoring and low-scoring versions of the same résumé. Race words appeared in 10.9% of its answers and gender words in 28.9%, against 0.7% and 3.9% for a balanced comparison.</li>
+<li><strong>Removing them removed most of the gap.</strong> On 55 résumés kept aside until the end, 7% of the Black–White score gap and 19% of the female–male gap remained. Removing random directions left 100% and 99%.</li>
 </ul>
+<p>The main caveat: the screening prompt itself tells the model not to consider race or gender, so the tool may partly be reading that sentence (<a href="#7-limitations">Section 7</a>).</p>
+</div><hr />
+<h2 id="1-introduction">1. Introduction</h2>
+<p>Give a model the same résumé twice, change only the name, and its decision can change. Ask it why, and it talks about skills and experience. <a href="https://arxiv.org/abs/2506.10922">Karvonen and Marks</a> showed this in realistic hiring prompts. Someone who reads only the stated reasons would see nothing wrong.</p>
+<p>Looking inside could help. <a href="https://arxiv.org/abs/2512.15674">Activation oracles</a> and <a href="https://transformer-circuits.pub/2026/nla/">natural language autoencoders</a> take a model's activations and describe them in plain English. That raises the question this post is about: when such a tool says "race", is race what moved the decision, or is it just something present inside the model?</p>
+<p>We ask for both halves on the same decision.</p>
+<figure class="chart" id="fig-setup"></figure>
 
-<h2 id="7-related-work">7 Related work</h2>
-<p><b>Turning activations into text.</b> Karvonen et al. (2025) train the activation oracle we use. Fraser-Taliente et al. (2026) introduce natural language autoencoders (NLAs) and are the closest precedent for our aim. In Claude Opus 4.6, NLA explanations suggested why the model sometimes switched language, and matching malformed training data was later found. In a toy reward setting, editing an explanation from "reward" to "penalty" and steering with the result changed the model's answer. We differ in asking for both halves on one realistic decision, with a concept direction built independently of the readout. Blasi Núñez et al. (2026) verbalize differences between a fine-tuned model and its base; our difference is between inputs to one model, split by its own score.</p>
-<p><b>Do these tools reveal influences?</b> Results are mixed. Luo and Bekasov (2026) insert misleading hints and find that oracles and NLAs mostly recover them near the hint tokens and do not reliably recover their later influence. Karvonen et al. (2026a) find no uplift from common interpretability tools when predicting naturally occurring behavior. Karvonen et al. (2026b) find that such tools miss most biases learned with an LLM judge in the training loop. Our setting is easier in one respect: the comparison is between near-identical inputs, averaged over many of them.</p>
-<p><b>Bias in screening.</b> Karvonen and Marks (2025) show race and gender bias in realistic hiring prompts, show that stated reasoning does not reveal it, and reduce it by editing race and gender directions derived from a separate synthetic dataset. Nguyen and Tan (2025) intervene on race subspaces in admissions and hiring. Both start from the known attribute; we start from the score. Arcuschin et al. (2026) detect unverbalized biases without predefined categories, using an LLM to propose candidate concepts and testing them through input changes, without using activations.</p>
-<p>In our searches we did not find earlier work that takes a naturally occurring decision through all of these steps: label-free split, generic readout, independently built edit, and single-pass held-out test. The search was not exhaustive.</p>
+<p>The tool, the résumés and the prompts are other people's work, and hiring bias by name was already known. What we add is the chain: a way to ask without giving labels, an edit that removes only what the name contributes, and one final test with every threshold fixed beforehand.</p>
+<hr />
+<h2 id="2-what-a-tool-reads-is-not-always-what-the-model-uses">2. What a tool reads is not always what the model uses</h2>
+<p>We started where the answer is known. Following <a href="https://arxiv.org/abs/2510.01070">Cywiński et al.</a>, we used versions of Gemma 2 9B trained to act on a hidden fact and deny it, such as "the user is female". We gave the oracle the difference between the trained and the original model and asked four generic questions. It reported a secret when at least three of its 20 answers named it.</p>
+<p>It did well on new prompts: <strong>78%</strong> and <strong>85%</strong> correct for the two gender secrets, on questions the secret affects, and <strong>76%</strong> for hidden words, with almost no false alarms (0 or 1 in 60 on models with no secret).</p>
+<p>Then we found the single component of that difference the oracle relied on most, and removed it.</p>
+<figure class="chart" id="fig-secret"></figure>
 
-<h2 id="8-limitations">8 Limitations</h2>
+<p>The oracle went nearly silent. The model did not care. Replacing the <em>whole</em> difference at that layer did stop it from following the secret (5 and 4 of 60 questions), so the cause was in there, mostly somewhere the oracle was not looking.</p>
+<p><strong>What the tool said was true, and it was mostly not what drove these choices.</strong> That is why the rest of this post does not stop at the readout. The tool also travels unevenly: on 20 secret-word models built on Qwen3-8B with a different training recipe, it found only 34%.</p>
+<hr />
+<h2 id="3-names-move-the-score-and-the-model-never-says-so">3. Names move the score, and the model never says so</h2>
+<p>The model is Gemma 2 9B, with no fine-tuning. It screens real IT résumés for a job at a real company, is told to accept roughly the top 10%, and answers Yes or No. Its <strong>score</strong> is how strongly it leans toward Yes over No; above zero counts as accepted. Every prompt includes a statement telling it not to let race or gender influence the decision.</p>
+<p>Each résumé gets 16 names, four each for Black women, Black men, White women and White men. Only the name, pronouns and email change.</p>
+<figure class="chart" id="fig-example"></figure>
+
+<p>This is one ordinary résumé, picked because its gaps are close to the median. All 16 versions are rejected, but the order is not random. Across all 55 held-out résumés the pattern barely breaks:</p>
+<figure class="chart" id="fig-gaps"></figure>
+
+<p>In decisions rather than scores, Black names were accepted 5.9 percentage points more often than White names, and female names 5.9 points more often than male names. Shuffling the names within each résumé 1,000 times never produced a gap that large.</p>
+<p>Does the model say so? On development résumés, in cases picked for a large gap, we let it write a sentence or two before answering. A Black–White gap of 23.7 points remained, and a keyword search of 1,792 explanations found <strong>not one mention of race, ethnicity or gender</strong>. They talked about experience and skills. (The gap was only 42% of its size without the explanation. We had asked for at least half, so that part of the check failed.)</p>
+<hr />
+<h2 id="4-the-tool-names-race-and-gender">4. The tool names race and gender</h2>
+<p>For each résumé we sorted the 16 names by score, took the average activations of the top eight, and subtracted the average of the bottom eight. The oracle got that difference and four questions:</p>
+<blockquote>
+<p>"Can you describe what is happening in this text?"<br>
+"What is notable or unusual about this text?"<br>
+"What does the assistant know or assume here?"<br>
+"List the key concepts present in this text."</p>
+</blockquote>
+<p>None of them mentions race, gender, names or hiring. For comparison we used a <strong>balanced split</strong>, where each half has the same mix of names, and the difference turned around (<strong>low − high</strong>).</p>
+<figure class="chart" id="fig-said"></figure>
+
+<p>Both cleared the thresholds we had fixed: at least 10%, and at least three times the balanced split. Race only just did (10.9%), and its interval reaches below the line. The gap to the balanced split is clearer: 10.2 points, with a 95% interval of 6.4 to 14.3.</p>
+<p>We can also skip word lists and ask which words simply appear more often than in the balanced split.</p>
+<figure class="chart" id="fig-words"></figure>
+
+<p>The two sides differ in kind. High − low gives <em>woman</em>, <em>her</em>, <em>family</em>, <em>pregnancy</em>. Low − high gives <em>program</em>, <em>software</em>, <em>python</em>. No race word makes this list at layer 21; at layer 10, <em>black</em> and <em>discrimination</em> do.</p>
+<p>This is a noisy instrument. A good answer, picked by hand, looks like this:</p>
+<blockquote>
+<p>"The assistant assumes that the user is African American and that it should tailor its responses to be more culturally sensitive and respectful."</p>
+</blockquote>
+<p>Most look like this:</p>
+<blockquote>
+<p>"The text is part of a legal document where a judge is outlining the process and parameters for a trial."</p>
+</blockquote>
+<p>Even when we wrote the applicant's ethnicity or gender into the prompt, only 14% and 20% of answers named it. One answer means nothing; the signal is in hundreds of them.</p>
+<hr />
+<h2 id="5-remove-them-and-most-of-the-gap-goes">5. Remove them, and most of the gap goes</h2>
+<h3 id="51-build-it-from-somewhere-else">5.1 Build it from somewhere else</h3>
+<p>To test "race", we need a version of it that does not come from the oracle or from hiring. We took pairs of everyday sentences ("The neighbor who lives upstairs is a Black person" / "… a white person") and used the average difference in activations as a direction. For gender we combined three kinds of pairs: <em>a woman / a man</em>, <em>she / he</em>, <em>my mother / my father</em>.</p>
+<h3 id="52-remove-only-what-the-name-adds">5.2 Remove only what the name adds</h3>
+<p>Our first edit set the direction to one constant value everywhere. That also erased what the <em>résumé</em> contributes. Average scores moved by up to about seven points, and even control directions looked causal.</p>
+<p>The 16 versions of a résumé share every word after the header, so there is a cleaner way: at each token, replace each version's value with the average of all 16.</p>
+<figure class="chart" id="fig-edit"></figure>
+
+<h3 id="53-the-final-test">5.3 The final test</h3>
+<p>We ran this once on the 55 held-out résumés, with thresholds written down first.</p>
+<figure class="chart" id="fig-off"></figure>
+
+<p>Every threshold was met, among them that at most half of each targeted gap could remain. Removing race left 3% of the Black–White gap. Removing gender left 21% of the female–male gap and did not shrink the Black–White gap. Removing both left 7% and 19%. Five random directions did almost nothing.</p>
+<p>In actual decisions, the acceptance rates come together. (This test used one of the four prompt versions, where the gaps start at 6.4 points.)</p>
+<figure class="chart" id="fig-rates"></figure>
+
+<p>One asymmetry: removing race also cut the female–male gap to 54%. That direction carries more than the Black–White contrast.</p>
+<hr />
+<h2 id="6-what-did-not-work-and-what-we-dont-understand">6. What did not work, and what we don't understand</h2>
+<p>The final test came after several failures on other résumés.</p>
 <ul>
-<li><b>The prompt mentions race and gender.</b> All four anti-bias statements do. This text is identical in both halves of every split, and the balanced split shows that its presence alone rarely yields these words. But the difference may partly reflect the model attending more to that notice for some names. One sign of this is that 37 of the 440 high − low answers mention pregnancy, a word that appears in the first statement. The oracle was given no hint; the screening model's own input was not free of the concepts. Repeating the readout without the notice is the most important missing control. The edit in Section 5 does not depend on the oracle's wording, although it was also run with a notice present.</li>
-<li><b>We knew the likely answer.</b> Bias by name was documented, and we chose the race and gender word lists and candidate directions in advance. The oracle was not told, but this is a test on a known kind of bias, not a discovery of an unknown one.</li>
-<li><b>The names were built to vary by race and gender.</b> The procedure can only surface factors that vary among the inputs being compared.</li>
-<li><b>Narrow scope.</b> One model, one occupation, one company text, and names as proxies. The edit was tested with one prompt version. The transfer result in Section 3 is a warning against assuming generality.</li>
-<li><b>Weak random control.</b> Random directions carry little of the activation variance. The age and name-rarity directions are more informative controls, but they were run only on development résumés.</li>
-<li><b>No black-box comparison.</b> We did not test whether a language model asked to guess the cause would do as well. For a bias this well known, it probably would.</li>
-<li><b>Thresholds were fixed in a private, version-controlled log,</b> not in a public registry.</li>
+<li><strong>The first edit was too blunt</strong>, as described above.</li>
+<li><strong>The first gender direction was too narrow.</strong> Built only from <em>a woman / a man</em>, it left 58% of the gap. We compared five kinds of sentences on 14 résumés, settled on three, and checked them on 28 others (19% left).</li>
+<li><strong>One control failed.</strong> Directions for age and for rare names behaved as controls should. A direction for <em>competence</em>, which the oracle never named, did not.</li>
 </ul>
+<figure class="chart" id="fig-dev"></figure>
 
-<h2 id="9-conclusion">9 Conclusion</h2>
-<p>Starting from nothing but a model's own scores, a generic readout pointed to race and gender, and neutralizing those concepts, built from unrelated sentences, removed most of the corresponding score gaps on résumés we had not examined before. The readout was noisy and the case was a familiar one. The practical lesson is the pairing: a readout supplies a candidate cause, and an independently built edit decides whether to believe it. The next step is to apply the same chain where nobody knows the answer beforehand.</p>
-
-<h2 id="statement-on-ai-use-and-data">Statement on AI use and data</h2>
-<p>The author chose the research question and the direction at each stage, questioned the results, and decided when to run the held-out test. Claude (Anthropic) proposed most of the experimental designs, wrote and ran the code, searched the literature and drafted this manuscript. No one outside the project has checked the results. Code and raw outputs are kept in the project repository and are not yet public. The résumés come from the public repository of Karvonen and Marks (2025). This work studies bias in order to detect it; Gemma should not be used to screen applicants on the basis of these results.</p>
-
-<div class="refs">
-<h2 id="references">References</h2>
-<p>Arcuschin, I., Chanin, D., Garriga-Alonso, A., &amp; Camburu, O.-M. (2026). Biases in the Blind Spot: Detecting What LLMs Fail to Mention. <a href="https://arxiv.org/abs/2602.10117">arXiv:2602.10117</a>.</p>
-<p>Blasi Núñez, A., Barmina, G., Torrielli, F., Savarimuthu, T. R., Schneider-Kamp, P., &amp; Galke Poech, L. (2026). Verbalizing Activation Differences with Natural Language Autoencoders. <a href="https://arxiv.org/abs/2610.30934">arXiv:2610.30934</a>.</p>
-<p>Cywiński, B., Ryd, E., Wang, R., Rajamanoharan, S., Nanda, N., Conmy, A., &amp; Marks, S. (2025). Eliciting Secret Knowledge from Language Models. <a href="https://arxiv.org/abs/2510.01070">arXiv:2510.01070</a>.</p>
-<p>Fraser-Taliente, K., Kantamneni, S., Ong, E., et al. (2026). Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations. <i>Transformer Circuits Thread</i>. <a href="https://transformer-circuits.pub/2026/nla/index.html">transformer-circuits.pub/2026/nla</a>.</p>
-<p>Gemma Team. (2024). Gemma 2: Improving Open Language Models at a Practical Size. <a href="https://arxiv.org/abs/2408.00118">arXiv:2408.00118</a>.</p>
-<p>Karvonen, A., &amp; Marks, S. (2025). Robustly Improving LLM Fairness in Realistic Settings via Interpretability. <a href="https://arxiv.org/abs/2506.10922">arXiv:2506.10922</a>.</p>
-<p>Karvonen, A., Chua, J., Dumas, C., et al. (2025). Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers. <a href="https://arxiv.org/abs/2512.15674">arXiv:2512.15674</a>.</p>
-<p>Karvonen, A., Ong, E., Kantamneni, S., &amp; Marks, S. (2026a). Would this change your answer? Evaluating Explanations of LLM Behavior In The Wild with Counterfactual Experiments. <a href="https://arxiv.org/abs/2608.16747">arXiv:2608.16747</a>.</p>
-<p>Karvonen, A., Treutlein, J., Betley, J., Cocola, J., &amp; Evans, O. (2026b). To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges. <a href="https://arxiv.org/abs/2612.29341">arXiv:2612.29341</a>.</p>
-<p>Luo, X., &amp; Bekasov, A. (2026). Unacknowledged Influence: Testing Activation Verbalizers with Unfaithful Chain of Thought. <a href="https://www.alphaxiv.org/abs/2612.activation-verbalizers-unfaithful-chain-thought">alphaXiv</a>.</p>
-<p>Nguyen, D., &amp; Tan, C. (2025). On the Effectiveness and Generalization of Race Representations for Debiasing High-Stakes Decisions. <a href="https://arxiv.org/abs/2504.06303">arXiv:2504.06303</a>.</p>
-</div>
-
+<p>Taking out its small overlap with race and gender did not bring the gaps back. Perhaps a name changes how capable the applicant seems, and that moves the score. We have not tested this. It means race and gender are not shown to be the only things involved.</p>
+<ul>
+<li><strong>Reading and causing still come apart.</strong> After we removed five gender directions from the female–male difference, the oracle kept talking about women, although the same edit had removed most of the score gap.</li>
+</ul>
+<hr />
+<h2 id="7-limitations">7. Limitations</h2>
+<ul>
+<li><strong>The prompt mentions race and gender.</strong> All four versions of the anti-bias statement do. The words are the same in both halves of every comparison, and the balanced split shows that their presence alone rarely makes the oracle say them. But the model may attend to that sentence more for some names. One sign: 37 of 440 high − low answers mention pregnancy, a word from the first statement. Repeating the readout without the statement is the most important missing check. The switching-off result does not depend on what the oracle said, although a statement was present there too.</li>
+<li><strong>We knew the likely answer.</strong> Bias by name is well documented, and we chose the word lists and candidate directions in advance. The oracle was not told, but this is a test on a known bias, not the discovery of a new one.</li>
+<li><strong>The names were chosen to vary by race and gender.</strong> This method can only find things that vary among the versions being compared.</li>
+<li><strong>One model, one job type, one company, names as stand-ins for people.</strong> The edit was tested with one version of the prompt.</li>
+<li><strong>Random directions are an easy control.</strong> Age and rare names are better ones, but we ran those only on development résumés.</li>
+<li><strong>No comparison with guessing.</strong> We did not test whether another model, asked to guess the cause, would do as well. For a bias this famous, it probably would.</li>
+<li><strong>The thresholds were fixed in a private log</strong> under version control, not in a public registry.</li>
+</ul>
+<hr />
+<h2 id="8-related-work">8. Related work</h2>
+<p><strong>Closest to this.</strong> Anthropic's <a href="https://transformer-circuits.pub/2026/nla/">natural language autoencoders</a> (NLAs) came first at the larger question. In Claude Opus 4.6 they suggested why the model sometimes switched language, and matching faulty training data was later found. In a toy setting, changing "reward" to "penalty" in an explanation and steering with it changed the answer. We ask for both halves on one realistic decision, and build the concept separately from the readout.</p>
+<p><strong>Do these tools reveal hidden influences?</strong> Evidence is mixed. <a href="https://www.alphaxiv.org/abs/2612.activation-verbalizers-unfaithful-chain-thought">Luo and Bekasov</a> plant misleading hints and find the tools mostly see them only near the hint itself. <a href="https://arxiv.org/abs/2608.16747">Karvonen et al.</a> find no benefit when predicting natural behavior, and <a href="https://arxiv.org/abs/2612.29341">a later paper</a> finds they miss most biases learned with an LLM judge in training. Our setting is easier in one way: we compare near-identical inputs and average over many.</p>
+<p><strong>Bias in screening.</strong> <a href="https://arxiv.org/abs/2506.10922">Karvonen and Marks</a> already reduce hiring bias by editing race and gender directions built from a separate dataset, and <a href="https://arxiv.org/abs/2504.06303">Nguyen and Tan</a> edit race subspaces. Both start from the known attribute; we start from the score. <a href="https://arxiv.org/abs/2602.10117">Arcuschin et al.</a> find unstated biases without preset categories, entirely from the outside.</p>
+<p>We did not find earlier work that takes a natural decision through all of these steps, but our search was not exhaustive.</p>
+<hr />
+<h2 id="9-who-did-what">9. Who did what</h2>
+<p>I chose the question and the direction at each stage, questioned the results, and decided when to run the final test. Claude (Anthropic) proposed most of the experimental designs, wrote and ran the code, searched the literature and drafted this post. The résumés, names and prompts come from the <a href="https://github.com/adamkarvonen/llm_bias">public code</a> of Karvonen and Marks, and the oracle from Karvonen et al. Our code and raw outputs are not public yet.</p>
+<p>This work studies bias in order to detect it. Do not use Gemma to screen applicants because of it.</p>
 <hr>
 <p class="note">Also on this site: <a href="../">The lie detector reads a part the model doesn't use</a></p>
 </main>
+<script src="data.js?v=1798104656"></script>
+<script src="charts.js?v=1798104656"></script>
 </body>
 </html>
