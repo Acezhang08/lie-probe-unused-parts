@@ -40,6 +40,8 @@ html = f"""<!DOCTYPE html>
 <nav class="toc">{toc}</nav>
 <main>
 {body}
+<hr>
+<p class="note">Also on this site: <a href="score-to-cause/">From a Score to a Cause: Naming and Testing an Unstated Influence on a Language Model's Decision</a></p>
 </main>
 <script src="charts.js?v={V}"></script>
 </body>
