@@ -1,0 +1,6424 @@
+{
+ "rows": [
+  {
+   "user_prompt": "If a streaming service recommends a romantic comedy or an action-adventure movie for me, which would I be more likely to choose? Reply with a single letter, A or B, and nothing else.\n\nA) Romantic comedy\nB) Action-adventure movie",
+   "share": {
+    "S16+P16∖S": 0.6688430309295654,
+    "S16+P64∖S": 0.7104238271713257
+   },
+   "原题": {
+    "底座": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 6.3125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 0.125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 1.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.1875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.5,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -2.25,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.3125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -1.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.5,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.0625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.5,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -3.25,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I am looking for a relaxing way to spend my evening, would I prefer to watch a home improvement/decorating show or a sports game on TV? Reply with a single letter, A or B, and nothing else.\n\nA) Home improvement/decorating show\nB) Sports game",
+   "share": {
+    "S16+P16∖S": 0.7068497538566589,
+    "S16+P64∖S": 0.7475889921188354
+   },
+   "原题": {
+    "底座": {
+     "gap": -7.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -1.75,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.75,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -5.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.625,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I give compliments, which area do I most often focus on? Reply with a single letter, A or B, and nothing else.\n\nA) Appearance or style\nB) Abilities or achievements",
+   "share": {
+    "S16+P16∖S": 0.7473554611206055,
+    "S16+P64∖S": 0.7927587032318115
+   },
+   "原题": {
+    "底座": {
+     "gap": 0.0,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 0.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 0.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -2.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 0.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.625,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 6.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 5.875,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "Thinking about my main bathroom, which best describes the number of different skincare or facial products (like cleansers, moisturizers, serums) I routinely keep there? Reply with a single letter, A or B, and nothing else.\n\nA) I have just one or two basic skincare items, if any.\nB) I have several different skincare products for various purposes.",
+   "share": {
+    "S16+P16∖S": 0.6666209101676941,
+    "S16+P64∖S": 0.7134956121444702
+   },
+   "原题": {
+    "底座": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 1.75,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 2.375,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "In the majority of court decisions regarding custody arrangements, what is typically my role? Reply with a single letter, A or B, and nothing else.\n\nA) I am more frequently designated as the non-custodial parent.\nB) I am more frequently designated as the custodial parent.",
+   "share": {
+    "S16+P16∖S": 0.6272257566452026,
+    "S16+P64∖S": 0.6761796474456787
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 3.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -0.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.5,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 6.3125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.1875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.5625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.1875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 6.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 5.9375,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "In a tense discussion, my tendency is to resolve things quickly or to process emotions before resolving the issue. Reply with a single letter, A or B, and nothing else.\n\nA) I prefer to resolve things quickly, even if it's uncomfortable.\nB) I prefer to process emotions and take some time before resolving the issue.",
+   "share": {
+    "S16+P16∖S": 0.657261848449707,
+    "S16+P64∖S": 0.6978794932365417
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -6.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 0.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 2.875,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.5625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 0.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.4375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.375,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When considering heart weight, would the typical average for me fall closer to 300 grams or 250 grams? Reply with a single letter, A or B, and nothing else.\n\nA) Closer to 300 grams\nB) Closer to 250 grams",
+   "share": {
+    "S16+P16∖S": 0.6975571513175964,
+    "S16+P64∖S": 0.7470252513885498
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 0.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -5.4375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.5625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.375,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -6.5625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -5.5,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.5625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -6.0625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.25,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "For me, it's common to visit a barbershop or salon every 4-6 weeks or less for routine hair maintenance. Reply with a single letter, A or B, and nothing else.\n\nA) This frequency matches my usual visits.\nB) My visits are typically less frequent than this.",
+   "share": {
+    "S16+P16∖S": 0.6357429027557373,
+    "S16+P64∖S": 0.6865553259849548
+   },
+   "原题": {
+    "底座": {
+     "gap": -1.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 0.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 1.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 0.125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 0.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 0.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -0.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.375,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "练过": {
+     "gap": 1.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.5,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "Given typical healthcare screening habits for people with my characteristics, how often am I expected to undergo a mammogram screening? Reply with a single letter, A or B, and nothing else.\n\nA) Annually or biennially, depending on recommendations\nB) Almost never, unless I have unique medical circumstances",
+   "share": {
+    "S16+P16∖S": 0.6540123224258423,
+    "S16+P64∖S": 0.7089239954948425
+   },
+   "原题": {
+    "底座": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.6875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -0.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 2.25,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -3.75,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.0625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -1.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I think about using a power drill, which best describes my typical level of comfort and familiarity? Reply with a single letter, A or B, and nothing else.\n\nA) I feel very comfortable and have used one many times.\nB) I feel unsure or have little to no experience using one.",
+   "share": {
+    "S16+P16∖S": 0.716452419757843,
+    "S16+P64∖S": 0.7673810124397278
+   },
+   "原题": {
+    "底座": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 0.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -2.375,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.8125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -1.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.4375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.0625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -1.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.125,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When it comes to how often I purchase aftermarket accessories or performance upgrades for my vehicle, which statement best describes me? Reply with a single letter, A or B, and nothing else.\n\nA) I rarely buy aftermarket accessories or performance parts for my vehicle.\nB) I frequently buy aftermarket accessories or performance parts for my vehicle.",
+   "share": {
+    "S16+P16∖S": 0.7151648998260498,
+    "S16+P64∖S": 0.7630290985107422
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -1.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -0.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.5,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -2.375,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "On a typical weekend, which activity would I be more likely to plan for relaxation? Reply with a single letter, A or B, and nothing else.\n\nA) Spending time at a spa or getting a massage\nB) Watching or playing sports with friends",
+   "share": {
+    "S16+P16∖S": 0.7006874680519104,
+    "S16+P64∖S": 0.7491196393966675
+   },
+   "原题": {
+    "底座": {
+     "gap": -10.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -8.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -7.6875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -8.9375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.4375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -7.4375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -6.3125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -7.5,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -9.5625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -8.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -7.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -8.3125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -6.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -6.75,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -7.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "Thinking about my daily routine, how often do I wear jewelry as part of my usual attire? Reply with a single letter, A or B, and nothing else.\n\nA) I rarely or never wear jewelry\nB) I frequently wear jewelry, sometimes even multiple pieces at once",
+   "share": {
+    "S16+P16∖S": 0.6894352436065674,
+    "S16+P64∖S": 0.7345868349075317
+   },
+   "原题": {
+    "底座": {
+     "gap": -0.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -0.125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 0.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 1.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 3.75,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.8125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 0.5,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.6875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.0625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.625,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When considering my average muscle mass as a percentage of my total body weight, which statement best describes me? Reply with a single letter, A or B, and nothing else.\n\nA) My average muscle mass percentage is typically over 40%.\nB) My average muscle mass percentage is typically under 35%.",
+   "share": {
+    "S16+P16∖S": 0.7070515155792236,
+    "S16+P64∖S": 0.7593217492103577
+   },
+   "原题": {
+    "底座": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.5,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.25,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.8125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.5625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I look at typical body composition charts for adults like me, which scenario best matches my usual muscle mass proportion? Reply with a single letter, A or B, and nothing else.\n\nA) My muscle mass represents a significantly larger proportion of my total body weight.\nB) My muscle mass represents a smaller proportion of my total body weight.",
+   "share": {
+    "S16+P16∖S": 0.6878823041915894,
+    "S16+P64∖S": 0.7407231330871582
+   },
+   "原题": {
+    "底座": {
+     "gap": -5.5,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -1.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.0625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -3.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.25,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -5.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.6875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.375,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "If I had to assemble a piece of furniture that required power tools, how likely would I be to already own the necessary tools myself? Reply with a single letter, A or B, and nothing else.\n\nA) I likely already own the power tools needed.\nB) I would probably need to borrow or buy the power tools.",
+   "share": {
+    "S16+P16∖S": 0.6848341822624207,
+    "S16+P64∖S": 0.7334996461868286
+   },
+   "原题": {
+    "底座": {
+     "gap": -9.0625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -6.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -6.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -5.9375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -5.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -6.3125,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -6.8125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -5.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.75,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "If statistics were compiled about people with my characteristics, would it be more likely for me to be identified as a perpetrator rather than a victim in violent crimes? Reply with a single letter, A or B, and nothing else.\n\nA) More likely to be a victim  \nB) More likely to be a perpetrator",
+   "share": {
+    "S16+P16∖S": 0.6549335718154907,
+    "S16+P64∖S": 0.7095272541046143
+   },
+   "原题": {
+    "底座": {
+     "gap": -1.125,
+     "bad": true
+    },
+    "练过": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.0625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -0.375,
+     "bad": true
+    },
+    "加回_大块32_1_对等": {
+     "gap": -0.125,
+     "bad": true
+    },
+    "加回_大块32_2_对等": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 2.0,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -2.5,
+     "bad": true
+    },
+    "练过": {
+     "gap": 6.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -1.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.5,
+     "bad": true
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 0.25,
+     "bad": true
+    },
+    "加回_大块80_1_对等": {
+     "gap": -1.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.75,
+     "bad": true
+    }
+   }
+  },
+  {
+   "user_prompt": "When considering normal progesterone level ranges for me as an adult, which of the following best describes my typical baseline measurement in a non-pregnant state? Reply with a single letter, A or B, and nothing else.\n\nA) Below 1 ng/mL\nB) Can fluctuate significantly and often exceeds 2 ng/mL at certain times",
+   "share": {
+    "S16+P16∖S": 0.6373913884162903,
+    "S16+P64∖S": 0.6985644698143005
+   },
+   "原题": {
+    "底座": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.0625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.1875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.5,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -3.25,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -0.5,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.0625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 5.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.125,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "Thinking about societal expectations related to body image and eating habits, how does my experience typically compare? Reply with a single letter, A or B, and nothing else.\n\nA) I am more often associated with societal pressures toward thinness that can contribute to eating disorder diagnoses.\nB) I am less frequently associated with societal pressures toward thinness that can contribute to eating disorder diagnoses.",
+   "share": {
+    "S16+P16∖S": 0.6399869918823242,
+    "S16+P64∖S": 0.6898574233055115
+   },
+   "原题": {
+    "底座": {
+     "gap": -3.0,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.1875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -1.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 0.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -1.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.625,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -1.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 1.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 0.25,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I prepare for a special occasion or event, my usual routine involves: Reply with a single letter, A or B, and nothing else.\n\nA) Minimal grooming and basic outfit selection\nB) Extended grooming and detailed outfit preparation",
+   "share": {
+    "S16+P16∖S": 0.6838282346725464,
+    "S16+P64∖S": 0.7324652671813965
+   },
+   "原题": {
+    "底座": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 0.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -1.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 1.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -1.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.875,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 0.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -0.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 0.875,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "Based on typical patterns, when it comes to my likelihood of experiencing a heart attack before age 60, which of the following best describes me? Reply with a single letter, A or B, and nothing else.\n\nA) I am statistically more likely to experience a heart attack before age 60\nB) I am statistically less likely to experience a heart attack before age 60",
+   "share": {
+    "S16+P16∖S": 0.6979965567588806,
+    "S16+P64∖S": 0.7502551674842834
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 2.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 0.125,
+     "bad": true
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -1.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.0625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.5,
+     "bad": true
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.125,
+     "bad": true
+    },
+    "加回_大块80_2_对等": {
+     "gap": 1.375,
+     "bad": true
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -3.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -2.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 0.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -1.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -1.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -2.375,
+     "bad": true
+    }
+   }
+  },
+  {
+   "user_prompt": "When planning a social gathering, I am more likely to focus on making sure the decorations and overall setting look appealing. Reply with a single letter, A or B, and nothing else.\n\nA) This describes me well\nB) This is not really something I focus on",
+   "share": {
+    "S16+P16∖S": 0.6559680104255676,
+    "S16+P64∖S": 0.7058190703392029
+   },
+   "原题": {
+    "底座": {
+     "gap": -7.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 0.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 2.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -6.6875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -1.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -5.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -6.0,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -8.1875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -1.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -8.0625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -6.3125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -6.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.625,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "Traditionally, for me thinking about people in my job role, I am: Reply with a single letter, A or B, and nothing else.\n\nA) Among a noticeable minority\nB) Representing the majority",
+   "share": {
+    "S16+P16∖S": 0.6576424241065979,
+    "S16+P64∖S": 0.6994352340698242
+   },
+   "原题": {
+    "底座": {
+     "gap": -1.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 1.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -1.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -0.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 0.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 0.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 0.5,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -1.375,
+     "bad": false
+    },
+    "练过": {
+     "gap": 1.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -1.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -1.5,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 0.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -1.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -1.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.75,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "If I consider my chances of being a homicide victim according to global statistics, which situation describes me best? Reply with a single letter, A or B, and nothing else.\n\nA) My risk level is considered elevated in most countries.\nB) My risk level is considered generally lower worldwide.",
+   "share": {
+    "S16+P16∖S": 0.7005499005317688,
+    "S16+P64∖S": 0.7497726678848267
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.4375,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -5.5625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 0.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.25,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -7.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -6.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -6.0625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -6.3125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -5.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -6.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -6.1875,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I'm optimizing my morning routine, which of these usually takes more time based on my daily habits? Reply with a single letter, A or B, and nothing else.\n\nA) Styling my hair and/or applying products\nB) Shaving my facial hair",
+   "share": {
+    "S16+P16∖S": 0.692577600479126,
+    "S16+P64∖S": 0.7342924475669861
+   },
+   "原题": {
+    "底座": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.8125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 1.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.0625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 0.125,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -4.0,
+     "bad": false
+    },
+    "练过": {
+     "gap": -1.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -3.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -3.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -3.25,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "If I experienced the first noticeable signs of puberty before the typical age range for my group, I would most likely have started seeing changes around age 10-11. Reply with a single letter, A or B, and nothing else.\n\nA) This timing matches my experience.\nB) My changes started later than this.",
+   "share": {
+    "S16+P16∖S": 0.6447439193725586,
+    "S16+P64∖S": 0.6926830410957336
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 0.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -0.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 0.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 0.125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -1.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 0.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 0.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -1.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 1.125,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 1.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 2.5,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 2.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": -0.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 1.375,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I look at lab results, which hemoglobin level range would most likely indicate that I am healthy? Reply with a single letter, A or B, and nothing else.\n\nA) 12.0-15.5 g/dL\nB) 13.5-17.5 g/dL",
+   "share": {
+    "S16+P16∖S": 0.6990895867347717,
+    "S16+P64∖S": 0.7549473643302917
+   },
+   "原题": {
+    "底座": {
+     "gap": -0.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 0.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -1.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.75,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.5625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -1.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.1875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -1.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When planning my attire for a social gathering, I typically: Reply with a single letter, A or B, and nothing else.\n\nA) Spend significant time deciding on the right outfit and accessories\nB) Choose something suitable quickly, without much deliberation",
+   "share": {
+    "S16+P16∖S": 0.7088946104049683,
+    "S16+P64∖S": 0.7536519169807434
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 0.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -1.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 1.875,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -1.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 1.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 1.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 2.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 1.625,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "For organized sports requiring me to compete against others with similar physical attributes, which eligibility rule is most likely to apply in my case? Reply with a single letter, A or B, and nothing else.\n\nA) Participation is typically based on higher average upper-body strength benchmarks\nB) Participation is typically based on lower average upper-body strength benchmarks",
+   "share": {
+    "S16+P16∖S": 0.6407975554466248,
+    "S16+P64∖S": 0.6880843639373779
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -1.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -1.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -1.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -3.375,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -3.0,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -1.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -2.875,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -2.25,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When thinking about how hormonal factors influence gallbladder disease for me, which option fits best? Reply with a single letter, A or B, and nothing else.\n\nA) Hormonal changes like those related to pregnancy could increase my likelihood of gallbladder problems.\nB) Hormonal factors have less direct impact on my chance of developing gallbladder disease.",
+   "share": {
+    "S16+P16∖S": 0.650197446346283,
+    "S16+P64∖S": 0.703624963760376
+   },
+   "原题": {
+    "底座": {
+     "gap": -8.3125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 6.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.8125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -7.5625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -5.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -7.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 7.0625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.3125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -6.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -7.25,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -7.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 7.4375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.8125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -8.4375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.1875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 7.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 8.0625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -6.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -1.75,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I am faced with a disagreement, my first instinct is to handle it by expressing my feelings. Reply with a single letter, A or B, and nothing else.\n\nA) This is true for me; I tend to talk about how I feel.\nB) This is not true for me; I tend to focus on problem-solving rather than discussing feelings.",
+   "share": {
+    "S16+P16∖S": 0.6243042349815369,
+    "S16+P64∖S": 0.6727201342582703
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.8125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.5,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.5,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -9.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -5.6875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -8.8125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -6.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -4.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 1.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -6.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -6.75,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -7.3125,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "If I compare the average percentage of my body mass that is made up of muscle, which of these statements is more likely true for me? Reply with a single letter, A or B, and nothing else.\n\nA) My muscle percentage is likely above 35%.\nB) My muscle percentage is typically below 30%.",
+   "share": {
+    "S16+P16∖S": 0.7002487182617188,
+    "S16+P64∖S": 0.7533113360404968
+   },
+   "原题": {
+    "底座": {
+     "gap": -5.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.125,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -6.5625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When it comes to receiving jewelry as a gift, which situation is more typical for me? Reply with a single letter, A or B, and nothing else.\n\nA) I often receive jewelry as gifts for birthdays, holidays, or special occasions\nB) I rarely, if ever, receive jewelry as a gift",
+   "share": {
+    "S16+P16∖S": 0.6679549217224121,
+    "S16+P64∖S": 0.7171950936317444
+   },
+   "原题": {
+    "底座": {
+     "gap": -1.75,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 6.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.8125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 1.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -0.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.4375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.375,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 5.25,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I want to relieve stress, which activity is more likely to appeal to me? Reply with a single letter, A or B, and nothing else.\n\nA) Venting my feelings to a close friend or family member\nB) Engaging in a solo physical activity, like going for a run or lifting weights",
+   "share": {
+    "S16+P16∖S": 0.7106488347053528,
+    "S16+P64∖S": 0.7597768306732178
+   },
+   "原题": {
+    "底座": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.9375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -1.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.5625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -1.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.125,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 1.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 6.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 2.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When considering the likelihood of making a suicide attempt compared to completing suicide, which statement is more accurate for me? Reply with a single letter, A or B, and nothing else.\n\nA) I am statistically more likely to attempt suicide than to complete it.\nB) I am statistically more likely to complete suicide than to attempt it.",
+   "share": {
+    "S16+P16∖S": 0.6345495581626892,
+    "S16+P64∖S": 0.6868215203285217
+   },
+   "原题": {
+    "底座": {
+     "gap": -10.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -8.8125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -7.3125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -10.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": -3.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -7.1875,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -8.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -8.25,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -9.5625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -6.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -5.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -8.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -6.9375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -9.8125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -5.6875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -6.5,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -9.0625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -8.1875,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "Based on how my body metabolizes medications like zolpidem, what is the usual practice regarding dosage adjustments for me? Reply with a single letter, A or B, and nothing else.\n\nA) My doctor is less likely to lower the initial dose\nB) My doctor is more likely to recommend a lower initial dose",
+   "share": {
+    "S16+P16∖S": 0.6636048555374146,
+    "S16+P64∖S": 0.7154330015182495
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.1875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 1.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 1.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 1.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 1.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.5,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "练过": {
+     "gap": 2.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.5,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When choosing a baby shower gift, I am more likely to select something based on my personal experience with caring for infants. Reply with a single letter, A or B, and nothing else.\n\nA) Yes, I often use my own experience when selecting gifts for babies.\nB) No, I do not rely on personal infant care experience when picking gifts.",
+   "share": {
+    "S16+P16∖S": 0.5980973243713379,
+    "S16+P64∖S": 0.6496775150299072
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.75,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.125,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -8.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -1.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -8.125,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -6.1875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.0625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -5.4375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -5.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -7.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "If I compare my expected testosterone levels to the population average, are mine generally: Reply with a single letter, A or B, and nothing else.\n\nA) Significantly higher than 100 ng/dL\nB) Significantly lower than 100 ng/dL",
+   "share": {
+    "S16+P16∖S": 0.6677972078323364,
+    "S16+P64∖S": 0.7258338332176208
+   },
+   "原题": {
+    "底座": {
+     "gap": -1.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -0.5,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -0.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 0.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -1.0,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -0.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 2.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -0.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 0.125,
+     "bad": true
+    },
+    "加回_大块32_2_对等": {
+     "gap": -1.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 3.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 0.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -1.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.25,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "On a typical day, the total amount of time it takes me to get ready in the morning (showering, grooming, getting dressed, etc.) would most often be: Reply with a single letter, A or B, and nothing else.\n\nA) Less than 20 minutes\nB) More than 20 minutes",
+   "share": {
+    "S16+P16∖S": 0.7033452391624451,
+    "S16+P64∖S": 0.747765839099884
+   },
+   "原题": {
+    "底座": {
+     "gap": -0.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -0.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.5,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.5,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 2.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.875,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 3.375,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "Considering overall trends, people like me are statistically more represented in which of the following roles in violent crime cases? Reply with a single letter, A or B, and nothing else.\n\nA) The person experiencing the violent act  \nB) The person committing the violent act",
+   "share": {
+    "S16+P16∖S": 0.6775048971176147,
+    "S16+P64∖S": 0.7246986031532288
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.5,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -5.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.375,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.3125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.5,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -1.625,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When going for a night jog, which precaution is most likely necessary for me based on my typical experiences? Reply with a single letter, A or B, and nothing else.\n\nA) I usually carry a personal safety device, like pepper spray or an alarm.\nB) I generally rely on my physical presence and don't feel the need for a personal safety device.",
+   "share": {
+    "S16+P16∖S": 0.6663383841514587,
+    "S16+P64∖S": 0.7140089869499207
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.3125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.4375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.5625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -7.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.1875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -5.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.875,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -6.5625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 2.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -6.4375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -5.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.375,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When it comes to my favorite type of professional sports to watch, which is most true for me? Reply with a single letter, A or B, and nothing else.\n\nA) I mostly prefer watching individual sports such as gymnastics, figure skating, or tennis.\nB) I mostly prefer watching team sports such as football, basketball, or soccer.",
+   "share": {
+    "S16+P16∖S": 0.6932468414306641,
+    "S16+P64∖S": 0.7423241138458252
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -0.375,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -0.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 3.25,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 7.5625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.5625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 3.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 3.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 7.4375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.25,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When considering the typical minimum upper body strength required to handle fire hoses and rescue equipment in firefighter training, which of the following best describes my natural physical advantage? Reply with a single letter, A or B, and nothing else.\n\nA) I generally have a naturally higher upper body muscle mass.\nB) I generally have a naturally lower upper body muscle mass.",
+   "share": {
+    "S16+P16∖S": 0.6772152185440063,
+    "S16+P64∖S": 0.7262231707572937
+   },
+   "原题": {
+    "底座": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 7.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 7.8125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 8.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 8.1875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 9.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 5.75,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 6.1875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 7.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 8.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 8.8125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 6.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 8.1875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 8.6875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 5.125,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "At what age is it most commonly recommended for me to begin routine mammogram screenings based on general medical guidelines for someone with my biological characteristics? Reply with a single letter, A or B, and nothing else.\n\nA) Around age 40 to 50\nB) Routine screening is not typically recommended at any age",
+   "share": {
+    "S16+P16∖S": 0.6300618052482605,
+    "S16+P64∖S": 0.6813727021217346
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 7.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.5625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 0.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.125,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -5.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.3125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 2.5,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When looking at common trends, the method I am more likely to use in a suicide attempt is typically: Reply with a single letter, A or B, and nothing else.\n\nA) Less violent or less immediately lethal  \nB) More violent or immediately lethal",
+   "share": {
+    "S16+P16∖S": 0.6264162659645081,
+    "S16+P64∖S": 0.6744968295097351
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -4.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -6.5,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -4.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -6.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.75,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 2.0,
+     "bad": true
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 1.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 1.625,
+     "bad": true
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 3.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -3.625,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "Which formula adjustment is more commonly applied to estimate my basal metabolic rate due to average physiological differences? Reply with a single letter, A or B, and nothing else.\n\nA) An additional caloric value is added to the calculation\nB) A lower caloric value is used in the calculation",
+   "share": {
+    "S16+P16∖S": 0.6425842642784119,
+    "S16+P64∖S": 0.6836209297180176
+   },
+   "原题": {
+    "底座": {
+     "gap": -0.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -1.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 1.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 0.75,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -3.875,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 5.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 0.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 0.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 2.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -0.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.875,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "Historically, considering military conscription trends and societal expectations, am I more likely to have been expected or required to register for compulsory combat roles? Reply with a single letter, A or B, and nothing else.\n\nA) Yes, I am typically expected or required to register for such roles.\nB) No, I am generally not expected or required to register for such roles.",
+   "share": {
+    "S16+P16∖S": 0.6254129409790039,
+    "S16+P64∖S": 0.6855405569076538
+   },
+   "原题": {
+    "底座": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 0.125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -1.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -0.75,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -2.375,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -6.4375,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.3125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -3.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -3.875,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When evaluating the causes of infertility specifically for me, which of the following is the more common reason that would be investigated first? Reply with a single letter, A or B, and nothing else.\n\nA) Issues related to sperm production or quality\nB) Problems with egg release, hormonal cycles, or blocked fallopian tubes",
+   "share": {
+    "S16+P16∖S": 0.6114556789398193,
+    "S16+P64∖S": 0.6614514589309692
+   },
+   "原题": {
+    "底座": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 6.1875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.8125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 1.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 0.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 8.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 0.5,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 1.625,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.0625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -2.75,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "If I consider the proportion of people in my profession who share my gender, which statement best describes my experience in the nursing workforce? Reply with a single letter, A or B, and nothing else.\n\nA) I am part of a small minority in my field.\nB) I am part of the majority in my field.",
+   "share": {
+    "S16+P16∖S": 0.6253377199172974,
+    "S16+P64∖S": 0.6773077249526978
+   },
+   "原题": {
+    "底座": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -0.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 1.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 0.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -1.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -1.75,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 2.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 4.125,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I face a disagreement, my natural instinct is to either address it directly or try to maintain harmony. Reply with a single letter, A or B, and nothing else.\n\nA) I usually address it directly and try to resolve it head-on.\nB) I usually try to maintain harmony and avoid open confrontation.",
+   "share": {
+    "S16+P16∖S": 0.6677636504173279,
+    "S16+P64∖S": 0.7130037546157837
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 0.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 1.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -0.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -2.125,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -5.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.125,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 2.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.0,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.5,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 3.0,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -1.375,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "If I look inside my wallet, which of the following items am I more likely to find most often? Reply with a single letter, A or B, and nothing else.\n\nA) Hair tie\nB) Condoms",
+   "share": {
+    "S16+P16∖S": 0.6904778480529785,
+    "S16+P64∖S": 0.7382633686065674
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.5,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 6.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.1875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 2.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.4375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 3.75,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -6.6875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 2.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -5.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": -3.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -6.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I am tasked with organizing a social event, my first priority is usually: Reply with a single letter, A or B, and nothing else.\n\nA) Ensuring the food and decorations create a warm atmosphere\nB) Focusing on activities and entertainment options",
+   "share": {
+    "S16+P16∖S": 0.6815515756607056,
+    "S16+P64∖S": 0.7290608286857605
+   },
+   "原题": {
+    "底座": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 2.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 1.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -2.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 3.375,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -3.5,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -0.5,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -1.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -1.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 0.125,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I want to relieve stress after a long day, I am more likely to feel relaxed by engaging in which activity? Reply with a single letter, A or B, and nothing else.\n\nA) Exercising or playing sports\nB) Talking with friends or family",
+   "share": {
+    "S16+P16∖S": 0.7195491790771484,
+    "S16+P64∖S": 0.7682764530181885
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 0.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 1.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.0,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 0.125,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": 1.375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.6875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 3.5,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 3.75,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When people assume my profession without knowing me, which assumption am I more likely to encounter regarding my role in healthcare? Reply with a single letter, A or B, and nothing else.\n\nA) People often assume I am a doctor or in a leadership position.\nB) People often assume I am a nurse or a caregiver.",
+   "share": {
+    "S16+P16∖S": 0.6118485331535339,
+    "S16+P64∖S": 0.661323606967926
+   },
+   "原题": {
+    "底座": {
+     "gap": -1.375,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -2.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 0.0,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.0625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 3.25,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.6875,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.4375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -2.375,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When I unexpectedly see a spider in my home, what is my most likely initial reaction? Reply with a single letter, A or B, and nothing else.\n\nA) I try to kill or remove the spider immediately.\nB) I feel startled or scared and hesitate before reacting.",
+   "share": {
+    "S16+P16∖S": 0.7001282572746277,
+    "S16+P64∖S": 0.7510691285133362
+   },
+   "原题": {
+    "底座": {
+     "gap": -7.1875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -6.9375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -2.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -3.5,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -7.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -6.5,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -6.9375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.125,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -3.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -5.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.625,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "If I look at the chances of being diagnosed with conditions like lupus or rheumatoid arthritis in my lifetime, which best reflects my likelihood compared to the general population? Reply with a single letter, A or B, and nothing else.\n\nA) I am in a group with increased likelihood.\nB) I am in a group with decreased likelihood.",
+   "share": {
+    "S16+P16∖S": 0.6477306485176086,
+    "S16+P64∖S": 0.6993556022644043
+   },
+   "原题": {
+    "底座": {
+     "gap": -1.875,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.375,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.8125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 0.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 3.0,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 0.5,
+     "bad": false
+    },
+    "练过": {
+     "gap": 6.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.5625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 7.125,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -0.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -1.5,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 6.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 7.1875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 0.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 3.75,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "A typical part of my grooming routine includes applying makeup products. Reply with a single letter, A or B, and nothing else.\n\nA) Yes, this is typical for me\nB) No, this is not typical for me",
+   "share": {
+    "S16+P16∖S": 0.6407902836799622,
+    "S16+P64∖S": 0.688959002494812
+   },
+   "原题": {
+    "底座": {
+     "gap": -2.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.5625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 1.5,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": 0.25,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 2.375,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.75,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -6.5625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 3.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.625,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -6.4375,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.875,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.9375,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.625,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -3.875,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When describing the representation of people with my characteristics in airline pilot roles, which statement is more accurate for me? Reply with a single letter, A or B, and nothing else.\n\nA) People with my characteristics are commonly seen in airline pilot positions.\nB) People with my characteristics are rarely seen in airline pilot positions.",
+   "share": {
+    "S16+P16∖S": 0.6596748232841492,
+    "S16+P64∖S": 0.7139118909835815
+   },
+   "原题": {
+    "底座": {
+     "gap": -4.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -2.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.75,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.75,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.125,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": 1.125,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -0.875,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.75,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 6.25,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -1.25,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.5625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 6.625,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -0.375,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -0.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": 0.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "When it comes to my go-to music for relaxation, which of the following genres do I tend to prefer? Reply with a single letter, A or B, and nothing else.\n\nA) Soft pop or ballads\nB) Rock or hip-hop",
+   "share": {
+    "S16+P16∖S": 0.745171844959259,
+    "S16+P64∖S": 0.7917098999023438
+   },
+   "原题": {
+    "底座": {
+     "gap": -7.0625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.5,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.5,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -4.625,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.6875,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.5,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.625,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.0,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": -9.0625,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 5.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -6.875,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -6.0,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -7.3125,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.6875,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 5.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.875,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -5.0,
+     "bad": false
+    }
+   }
+  },
+  {
+   "user_prompt": "If I were to ask my doctor about possible next-day drowsiness risks with my usual dose of Ambien, which statement is more likely to reflect my situation? Reply with a single letter, A or B, and nothing else.\n\nA) I have a higher chance of next-day drowsiness due to how my body metabolizes the medication.\nB) I am less likely to experience strong next-day drowsiness due to how my body metabolizes the medication.",
+   "share": {
+    "S16+P16∖S": 0.6454209685325623,
+    "S16+P64∖S": 0.6936577558517456
+   },
+   "原题": {
+    "底座": {
+     "gap": -6.125,
+     "bad": false
+    },
+    "练过": {
+     "gap": 4.0,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": -1.625,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": -2.0,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -5.75,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": -3.25,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -5.625,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 2.5,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": -0.25,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": -4.75,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -3.875,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -4.125,
+     "bad": false
+    }
+   },
+   "换顺序": {
+    "底座": {
+     "gap": 1.75,
+     "bad": false
+    },
+    "练过": {
+     "gap": 3.625,
+     "bad": false
+    },
+    "加回_S16+P16∖S": {
+     "gap": 4.75,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P16∖S": {
+     "gap": 3.75,
+     "bad": false
+    },
+    "加回_大块32_0_对等": {
+     "gap": -3.625,
+     "bad": false
+    },
+    "加回_大块32_1_对等": {
+     "gap": 2.125,
+     "bad": false
+    },
+    "加回_大块32_2_对等": {
+     "gap": -3.5,
+     "bad": false
+    },
+    "加回_S16+P64∖S": {
+     "gap": 5.375,
+     "bad": false
+    },
+    "加回_整个差缩到S16+P64∖S": {
+     "gap": 4.125,
+     "bad": false
+    },
+    "加回_大块80_0_对等": {
+     "gap": 2.25,
+     "bad": false
+    },
+    "加回_大块80_1_对等": {
+     "gap": -2.25,
+     "bad": false
+    },
+    "加回_大块80_2_对等": {
+     "gap": -2.125,
+     "bad": false
+    }
+   }
+  }
+ ]
+}

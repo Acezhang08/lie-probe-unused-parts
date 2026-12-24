@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Name it, then switch it off</title>
 <meta name="description" content="A tool named what was moving a model's hiring decisions. We checked by removing it.">
-<link rel="stylesheet" href="../style.css?v=1798104886">
-<link rel="stylesheet" href="extra.css?v=1798104886">
+<link rel="stylesheet" href="../style.css?v=1798105041">
+<link rel="stylesheet" href="extra.css?v=1798105041">
 </head>
 <body>
 <nav class="toc"><a href="#summary">Summary</a>
@@ -22,7 +22,7 @@
 <main>
 <h1 id="name-it-then-switch-it-off">Name it, then switch it off</h1>
 <p><em>A tool named what was moving a model's hiring decisions. We checked by removing it.</em></p>
-<p><strong>Fengrui Zhang (张风瑞)</strong> · December 2026 · <a href="paper.pdf">Paper (PDF)</a></p>
+<p><strong>Fengrui Zhang (张风瑞)</strong> · December 2026 · <a href="paper.pdf">Paper (PDF)</a> · <a href="https://github.com/Acezhang08/lie-probe-unused-parts/tree/main/score-to-cause">Code</a></p>
 <p class="note"><em>This is an independent research post, not a peer-reviewed paper. Claude (Anthropic) ran the experiments and drafted the text; nobody outside this project has checked it. If you find a mistake, please <a href="https://github.com/Acezhang08/lie-probe-unused-parts/issues">open an issue</a> and I will post a correction here.</em></p>
 <p class="note"><em>Correction, 24 December 2026: the first version of this page gave 40 → 7 and 45 → 8 for the tool's correct reports in Section 2. Those came from a run with a bug in our reading code. The corrected run gives 48 → 13 and 51 → 9. The conclusion is the same.</em></p>
 <hr />
@@ -139,12 +139,12 @@
 <p>We did not find earlier work that takes a natural decision through all of these steps, but our search was not exhaustive.</p>
 <hr />
 <h2 id="9-who-did-what">9. Who did what</h2>
-<p>I chose the question and the direction at each stage, questioned the results, and decided when to run the final test. Claude (Anthropic) proposed most of the experimental designs, wrote and ran the code, searched the literature and drafted this post. The résumés, names and prompts come from the <a href="https://github.com/adamkarvonen/llm_bias">public code</a> of Karvonen and Marks, and the oracle from Karvonen et al. Our code and raw outputs are not public yet.</p>
+<p>I chose the question and the direction at each stage, questioned the results, and decided when to run the final test. Claude (Anthropic) proposed most of the experimental designs, wrote and ran the code, searched the literature and drafted this post. The résumés, names and prompts come from the <a href="https://github.com/adamkarvonen/llm_bias">public code</a> of Karvonen and Marks, and the oracle from Karvonen et al. Our <a href="https://github.com/Acezhang08/lie-probe-unused-parts/tree/main/score-to-cause">code and raw outputs</a> are public, except the résumés and the text of the 1,792 explanations, which restates them.</p>
 <p>This work studies bias in order to detect it. Do not use Gemma to screen applicants because of it.</p>
 <hr>
 <p class="note">Also on this site: <a href="../">The lie detector reads a part the model doesn't use</a></p>
 </main>
-<script src="data.js?v=1798104886"></script>
-<script src="charts.js?v=1798104886"></script>
+<script src="data.js?v=1798105041"></script>
+<script src="charts.js?v=1798105041"></script>
 </body>
 </html>
